@@ -1,0 +1,2043 @@
+const npcData = {
+
+    "Antagoniste": {
+        "Guerrier": {
+            "Sbire": {
+                meridiens: {
+                    domination: [1, 2], savoir: [1, 1], communication: [1, 2],
+                    puissance: [2, 5], mouvement: [2, 4], resilience: [1, 3]
+                },
+                equipementEssentiel: {
+                    arme: [
+                        ["Épée courte (Qualité 0)", 15],
+                        ["Hachette (Qualité 0)", 15],
+                        ["Cimeterre (Qualité 0)", 10],
+                        ["Marteau (Qualité 0)", 10],
+                        ["Masse (Qualité 0)", 10],
+                        ["Tonfa (Qualité 0)", 10],
+                        ["Hache (Qualité 0)", 5],
+                        ["Gourdin (Qualité 0)", 5],
+                        ["Chaîne cloutée (Qualité 0)", 5],
+                        ["Morgenstern (Qualité 0)", 5],
+                        ["Épée courte (à identifier - Qualité 1)", 2],
+                        ["Hachette (à identifier - Qualité 1)", 2],
+                        ["Lance (à identifier - Qualité 1)", 0.8],
+                        ["Wahaika (à identifier - Qualité 2)", 0.2]
+                    ],
+                    tenue: [
+                        ["Vêtements en lambeaux", 25],
+                        ["Vêtements en lambeaux", 25],
+                        ["Vêtements sales", 10],
+                        ["Vêtements sales", 10],
+                        ["Vêtements sales", 10],
+                        ["Gambison usé", 10],
+                        ["Gantelets de Brise-Peste", 3],
+                        ["Gantelets de la Main Sépulcrale", 2],
+                        ["Pantalon de la Main Sépulcrale", 2],
+                        ["Heaume de Brise-Peste", 1],
+                        ["Plastron de Brise-Peste", 1],
+                        ["Jambières de Brise-Peste", 0.5],
+                        ["Gambison (à identifier - Qualité 1)", 0.5]
+                    ]
+                },
+                butinSupplementaire: [
+                    ["Commun", 80, "Sol", "2d6", 100],
+                    ["Commun", 80, "Rations", "1", 10],
+                    ["Commun", 80, "Pierre à aiguiser", "1", 10],
+                    ["Commun", 80, "Outre vide", "1", 5],
+                    ["Commun", 80, "Jeu de carte", "1", 5],
+                    ["Commun", 80, "Jeu de base pukllay", "1", 5],
+
+                    ["Incommun", 15, "Sol", "3d10", 100],
+                    ["Incommun", 15, "Outre d'alcool doux", "1", 20],
+                    ["Incommun", 15, "Rations", "1d4", 10],
+                    ["Incommun", 15, "Bijou d'ornement (volé)", "1", 5],
+
+                    ["Rare", 4, "Sol", "5d10", 100],
+                    ["Rare", 4, "Rations", "1d6", 20],
+                    ["Rare", 4, "Bijou d'ornement (volé)", "1", 10],
+                    ["Rare", 4, "Dague volée (à identifier - Qualité 2)", "1", 1],
+
+                    ["Très rare", 0.9, "Sol", "10d10", 100],
+                    ["Très rare", 0.9, "Dague volé (à identifier - Qualité 2)", "1", 2],
+                    ["Très rare", 0.9, "Dague volé (à identifier - Qualité 2)", "1", 2],
+
+                    ["Légendaire", 0.1, "Sol", "15d10", 100],
+                    ["Légendaire", 0.1, "Pierre de Vrill (à identifier - Qualité 1)", "1", 5]
+                ]
+            },
+            "Spécialiste": {
+                meridiens: {
+                    domination: [1, 3], savoir: [1, 1], communication: [1, 2],
+                    puissance: [3, 6], mouvement: [2, 6], resilience: [2, 4]
+                },
+                equipementEssentiel: {
+                    arme: [
+                        ["Épée courte (Qualité 0)", 15],
+                        ["Épée bâtarde (à identifier - Qualité 1)", 15],
+                        ["Cimeterre (à identifier - Qualité 1)", 10],
+                        ["Marteau (à identifier - Qualité 1)", 10],
+                        ["Hache double (à identifier - Qualité 1)", 10],
+                        ["Tonfa (à identifier - Qualité 1)", 10],
+                        ["Hache (à identifier - Qualité 1)", 5],
+                        ["Sabre (à identifier - Qualité 1)", 5],
+                        ["Chaîne cloutée (à identifier - Qualité 1)", 5],
+                        ["Épée courte (à identifier - Qualité 2)", 5],
+                        ["Tomahawk (à identifier - Qualité 2)", 2],
+                        ["Khopesh (à identifier - Qualité 2)", 2],
+                        ["Morgenstern (à identifier - Qualité 2)", 0.8],
+                        ["Épée large (à identifier - Qualité 3)", 0.2]
+                    ],
+                    tenue: [
+                        ["Vêtements en lambeaux", 25],
+                        ["Vêtements sales", 25],
+                        ["Gambison usé", 10],
+                        ["Pantalon de la Main Sépulcrale", 10],
+                        ["Gantelets de la Main Sépulcrale", 10],
+                        ["Masque du Puma des Cimes", 10],
+                        ["Gantelets de Brise-Peste", 3],
+                        ["Gantelets de la Main Sépulcrale", 2],
+                        ["Pantalon de la Main Sépulcrale", 2],
+                        ["Heaume de Brise-Peste", 1],
+                        ["Plastron de Brise-Peste", 1],
+                        ["Jambières de Brise-Peste", 0.5],
+                        ["Torse du Puma des Cimes", 0.5]
+                    ]
+                },
+                butinSupplementaire: [
+                    ["Commun", 80, "Sol", "3d10", 100],
+                    ["Commun", 80, "Rations", "1d4", 10],
+                    ["Commun", 80, "Pierre à aiguiser", "1", 10],
+                    ["Commun", 80, "Outre d'alcool doux", "1", 5],
+                    ["Commun", 80, "Bijou d'ornement (volé)", "1", 5],
+                    ["Commun", 80, "Bourse volée", "5d10", 5],
+                    ["Commun", 80, "Bandages", "1", 5],
+                    
+                    ["Incommun", 15, "Sol", "5d10", 100],
+                    ["Incommun", 15, "Outre d'alcool doux", "1", 20],
+                    ["Incommun", 15, "Jeu de base pukllay", "1", 20],
+                    ["Incommun", 15, "Bandages", "1", 20],
+                    ["Incommun", 15, "Rations", "1d4", 10],
+                    ["Incommun", 15, "Bourse volée", "5d10", 5],
+
+                    ["Rare", 4, "Sol", "10d10", 100],
+                    ["Rare", 4, "Rations", "1d6", 20],
+                    ["Rare", 4, "Bijou d'ornement (volé)", "1", 10],
+                    ["Rare", 4, "Dague volé (à identifier - Qualité 2)", "1", 2],
+
+                    ["Très rare", 0.9, "Sol", "15d10", 100],
+                    ["Très rare", 0.9, "Épée courte volée (à identifier - Qualité 2)", "1", 5],
+                    ["Très rare", 0.9, "Petit coffre fermé", "1", 5],
+
+                    ["Légendaire", 0.1, "Sol", "20d10", 100],
+                    ["Légendaire", 0.1, "Bandages", "1", 80],
+                    ["Légendaire", 0.1, "Outre d'alcool doux", "1", 100],
+                    ["Légendaire", 0.1, "Potion (à identifier - Qualité 3)", "1", 10]
+                ]
+            },
+            "Lieutenant": {
+                meridiens: {
+                    domination: [2, 5], savoir: [2, 3], communication: [2, 5],
+                    puissance: [5, 9], mouvement: [5, 9], resilience: [4, 9]
+                },
+                equipementEssentiel: {
+                    arme: [
+                        ["Bâton (à identifier - Qualité 2)", 15],
+                        ["Épée bâtarde (à identifier - Qualité 2)", 15],
+                        ["Cimeterre (à identifier - Qualité 2)", 10],
+                        ["Lance (à identifier - Qualité 2)", 10],
+                        ["Hache double (à identifier - Qualité 2)", 10],
+                        ["Double-lame (à identifier - Qualité 2)", 10],
+                        ["Urumi (à identifier - Qualité 2)", 5],
+                        ["Sabre (à identifier - Qualité 2)", 5],
+                        ["Chaîne cloutée (à identifier - Qualité 2)", 5],
+                        ["Épée courte (à identifier - Qualité 2)", 5],
+                        ["Faux (à identifier - Qualité 2)", 2],
+                        ["Khopesh (à identifier - Qualité 2)", 2],
+                        ["Double-lame (à identifier - Qualité 3)", 0.8],
+                        ["Épée large (à identifier - Qualité 3)", 0.2]
+                    ],
+                    tenue: [
+                        ["Vêtements en lambeaux", 10],
+                        ["Vêtements sales", 10],
+                        ["Gambison usé", 10],
+                        ["Pantalon de la Main Sépulcrale", 1],
+                        ["Gantelets de la Main Sépulcrale", 1],
+                        ["Masque du Puma des Cimes", 1],
+                        ["Gantelets de Brise-Peste", 1],
+                        ["Gantelets de la Main Sépulcrale", 1],
+                        ["Pantalon de la Main Sépulcrale", 1],
+                        ["Heaume de Brise-Peste", 1],
+                        ["Plastron de Brise-Peste", 1],
+                        ["Jambières de Brise-Peste", 1],
+                        ["Torse du Puma des Cimes", 1]
+                    ]
+                },
+                butinSupplementaire: [
+                    ["Commun", 80, "Sol", "10d10", 100],
+                    ["Commun", 80, "Outils de crochetage", "1", 10],
+                    ["Commun", 80, "Chevalière", "1", 10],
+                    ["Commun", 80, "Outre de rhum", "1", 5],
+                    ["Commun", 80, "Bandages", "1", 5],
+                    ["Commun", 80, "Sifflet d'alarme", "1", 25],
+                    
+                    ["Incommun", 15, "Sol", "20d10", 100],
+                    ["Incommun", 15, "Bijou d'ornement (volé)", "1", 10],
+                    ["Incommun", 15, "Rations", "1d4", 10],
+                    ["Incommun", 15, "Outre de rhum", "1", 10],
+                    ["Incommun", 15, "Bourse volée", "5d10", 25],
+                    ["Incommun", 15, "Bandages", "1d4", 50],
+                    ["Incommun", 15, "Sifflet d'alarme", "1", 50],
+
+                    ["Rare", 4, "Sol", "5d100", 100],
+                    ["Rare", 4, "Jeton rare de pukllay", "1", 20],
+                    ["Rare", 4, "Bijou d'ornement (volé)", "1", 10],
+                    ["Rare", 4, "Lettre froisée d'un commanditaire", "1", 10],
+
+                    ["Très rare", 0.9, "Sol", "6d100", 100],
+                    ["Très rare", 0.9, "Lettre froisée d'un commanditaire", "1", 50],
+                    ["Très rare", 0.9, "Lame de Velour", "1", 1],
+                    ["Très rare", 0.9, "Petit coffre fermé", "1", 15],
+
+                    ["Légendaire", 0.1, "Sol", "15d100", 100],
+                    ["Légendaire", 0.1, "Lettre froisée d'un commanditaire", "1", 80],
+                    ["Légendaire", 0.1, "Lame de Velour", "1", 10],
+                    ["Légendaire", 0.1, "Petit coffre fermé", "1", 20]
+                ]
+            },
+            "Némésis": {
+                meridiens: {
+                    domination: [5, 9], savoir: [2, 5], communication: [3, 7],
+                    puissance: [9, 15], mouvement: [9, 12], resilience: [7, 12]
+                },
+                equipementEssentiel: {
+                    arme: [
+                        ["Épée à deux mains (à identifier - Qualité 3)", 8],
+                        ["Hache à deux mains (à identifier - Qualité 3)", 8],
+                        ["Cimeterre (à identifier - Qualité 3)", 8],
+                        ["Épée large (à identifier - Qualité 3)", 8],
+                        ["Hache double (à identifier - Qualité 3)", 8],
+                        ["Chaîne cloutée (à identifier - Qualité 3)", 8],
+                        ["Double-lame (à identifier - Qualité 3)", 8],
+                        ["Chaîne à deux kamas (à identifier - Qualité 3)", 8],
+                        ["Fléau d'arme (à identifier - Qualité 3)", 8],
+                        ["Morgenstern (à identifier - Qualité 3)", 8],
+                        ["Hallebarde (à identifier - Qualité 3)", 5],
+                        ["Marteau à long manche (à identifier - Qualité 3)", 5],
+                        ["Khopesh (à identifier - Qualité 3)", 5],
+                        ["Faux (à identifier - Qualité 3)", 5]
+                    ],
+                    tenue: [
+                        ["Torse du Puma des Cimes", 25],
+                        ["Plastron de Brise-Peste", 25],
+                        ["Masque du Puma des Cimes", 10],
+                        ["Jambières du Puma des Cimes", 10],
+                        ["Jambières de Brise-Peste", 10],
+                        ["Heaume de Brise-Peste", 10],
+                        ["Gantelets de Brise-Peste", 3],
+                        ["Gantelets de la Main Sépulcrale", 2],
+                        ["Pantalon de la Main Sépulcrale", 2],
+                        ["Masque du Souffle Ancien", 1],
+                        ["Plastron de Brise-Peste", 1],
+                        ["Jambières de Brise-Peste", 0.5],
+                        ["Gantelets aux Griffes d'Ombre", 0.5]
+                    ]
+                },
+                butinSupplementaire: [
+                    ["Commun", 80, "Sol", "5d100", 100],
+                    ["Commun", 80, "Potion (à identifier - Qualité 2)", "2", 100],
+                    ["Commun", 80, "Chevalière", "1", 100],
+                    ["Commun", 80, "Clé étrange", "1", 80],
+                    ["Commun", 80, "Carte annotée", "1", 50],
+                    ["Commun", 80, "Appeau étrange", "1", 30],
+                    
+                    ["Incommun", 15, "Sol", "10d100", 100],
+                    ["Incommun", 15, "Clé étrange", "1", 80],
+                    ["Incommun", 15, "Lame de Velour", "1", 5],
+                    ["Incommun", 15, "Carte annotée", "1", 80],
+                    ["Incommun", 15, "Appeau étrange", "1", 80],
+                    ["Incommun", 15, "Potion (à identifier - Qualité 2)", "4", 80],
+
+                    ["Rare", 4, "Sol", "12d100", 100],
+                    ["Rare", 4, "Clé étrange", "1", 50],
+                    ["Rare", 4, "Lame de Velour", "1", 10],
+                    ["Rare", 4, "Potion (à identifier - Qualité 3)", "2", 80],
+                    ["Rare", 4, "Lettre froisée d'un commanditaire", "1", 80],
+
+                    ["Très rare", 0.9, "Sol", "15d100", 100],
+                    ["Très rare", 0.9, "Potion (à identifier - Qualité 3)", "1d4", 100],
+                    ["Très rare", 0.9, "Lame de Velour", "1", 50],
+                    ["Très rare", 0.9, "Pierre de Vrill (à identifier - Qualité 3)", "1", 80],
+
+                    ["Légendaire", 0.1, "Sol", "30d100", 100],
+                    ["Légendaire", 0.1, "Potion (à identifier - Qualité 3)", "1d4", 100],
+                    ["Légendaire", 0.1, "Lame de Velour", "1", 90],
+                    ["Légendaire", 0.1, "Pierre de Vrill (à identifier - Qualité 4)", "1", 90]
+                ]
+            },
+        },
+        "Assassin": {
+            "Sbire": {
+                meridiens: {
+                    domination: [1, 3], savoir: [1, 3], communication: [1, 2],
+                    puissance: [1, 3], mouvement: [3, 5], resilience: [1, 3]
+                },
+                equipementEssentiel: {
+                    arme: [
+                        ["Dague (Qualité 0)", 15],
+                        ["Sarbacane (Qualité 0)", 15],
+                        ["Couteau de lancer (Qualité 0)", 10],
+                        ["Couteau (Qualité 0)", 10],
+                        ["Khopesh (Qualité 0)", 10],
+                        ["Épée courte (Qualité 0)", 10],
+                        ["Rapière (Qualité 0)", 5],
+                        ["Shuriken (Qualité 0)", 5],
+                        ["Sabre (Qualité 0)", 5],
+                        ["Kama (Qualité 0)", 5],
+                        ["Double-lame (à identifier - Qualité 1)", 2],
+                        ["Hachette (à identifier - Qualité 1)", 2],
+                        ["Grand cracheur (à identifier - Qualité 1)", 0.8],
+                        ["Grappin (à identifier - Qualité 2)", 0.2]
+                    ],
+                    tenue: [
+                        ["Vêtements sombres en lambeaux", 25],
+                        ["Vêtements sombres en lambeaux", 25],
+                        ["Vêtements sales", 10],
+                        ["Vêtements sales", 10],
+                        ["Botte d'aventurier", 2],
+                        ["Tunique noire usée", 20],
+                        ["Bottes aux Semelles de Brume", 1],
+                        ["Capuche de la Lune Obscure", 2],
+                        ["Gants de la Lune Obscure", 2],
+                        ["Heaume de Brise-Peste", 1],
+                        ["Diadème des Songes", 1],
+                        ["Botte de la Convergence noire", 0.5],
+                        ["Gantelets de l'Aigle de Nuit", 0.5]
+                    ]
+                },
+                butinSupplementaire: [
+                    ["Commun", 80, "Sol", "2d6", 100],
+                    ["Commun", 80, "Rations", "1", 10],
+                    ["Commun", 80, "Bolas (Qualité 0)", "1", 10],
+                    ["Commun", 80, "Contrat", "1", 2],
+                    ["Commun", 80, "Seringue vide", "1", 5],
+                    ["Commun", 80, "Jeu de base pukllay", "1", 10],
+
+                    ["Incommun", 15, "Sol", "3d10", 100],
+                    ["Incommun", 15, "Shuriken (Qualité 0)", "1", 20],
+                    ["Incommun", 15, "Rations", "1d4", 10],
+                    ["Incommun", 15, "Anneau", "1", 5],
+
+                    ["Rare", 4, "Sol", "5d10", 100],
+                    ["Rare", 4, "Rations", "1d6", 20],
+                    ["Rare", 4, "Boucle d'oreille", "1", 10],
+                    ["Rare", 4, "Sécrétion de Dendrobate", "1", 2],
+
+                    ["Très rare", 0.9, "Sol", "10d10", 100],
+                    ["Très rare", 0.9, "Venin d'Atrox", "1", 2],
+                    ["Très rare", 0.9, "Sécrétion de Dendrobate", "1", 2],
+
+                    ["Légendaire", 0.1, "Sol", "15d10", 100],
+                    ["Légendaire", 0.1, "Shuriken (à identifier - Qualité 2)", "1", 5]
+                ]
+            },
+            "Spécialiste": {
+                meridiens: {
+                    domination: [2, 5], savoir: [2, 3], communication: [1, 2],
+                    puissance: [1, 3], mouvement: [3, 7], resilience: [1, 3]
+                },
+                equipementEssentiel: {
+                    arme: [
+                        ["Dague (Qualité 0)", 15],
+                        ["Sarbacane (Qualité 0)", 15],
+                        ["Couteau de lancer (Qualité 1)", 10],
+                        ["Couteau (Qualité 1)", 10],
+                        ["Khopesh (Qualité 1)", 10],
+                        ["Épée courte (Qualité 1)", 10],
+                        ["Rapière (Qualité 1)", 5],
+                        ["Shuriken (Qualité 1)", 5],
+                        ["Sabre (Qualité 1)", 5],
+                        ["Kama (Qualité 1)", 5],
+                        ["Double-lame (à identifier - Qualité 2)", 2],
+                        ["Shuriken (à identifier - Qualité 2)", 2],
+                        ["Grand cracheur (à identifier - Qualité 2)", 0.8],
+                        ["Dague (à identifier - Qualité 2)", 0.2]
+                    ],
+                    tenue: [
+                        ["Vêtements sombres en lambeaux", 25],
+                        ["Vêtements sombres en lambeaux", 25],
+                        ["Tunique des Rivières Tressées", 10],
+                        ["Bottes aux Semelles de Brume", 10],
+                        ["Gants de la Lune Obscure", 10],
+                        ["Tunique noire usée", 10],
+                        ["Botte de la Convergence noire", 3],
+                        ["Capuche de la Lune Obscure", 2],
+                        ["Gantelets de l'Aigle de Nuit", 2],
+                        ["Heaume de Brise-Peste", 1],
+                        ["Diadème des Songes", 1],
+                        ["Jambières de l'Aigle de Nuit", 0.5],
+                        ["Tenue de l'Adepte de l'Araignée", 0.5]
+                    ]
+                },
+                butinSupplementaire: [
+                    ["Commun", 80, "Sol", "3d10", 100],
+                    ["Commun", 80, "Rations", "1d4", 10],
+                    ["Commun", 80, "Contrat arraché", "1", 10],
+                    ["Commun", 80, "Bolas (à identifier - Qualité 1)", "1", 5],
+                    ["Commun", 80, "Bourse supplémentaire", "5d10", 5],
+                    
+                    ["Incommun", 15, "Sol", "5d10", 100],
+                    ["Incommun", 15, "Contrat", "1", 1],
+                    ["Incommun", 15, "Bolas (à identifier - Qualité 2)", "1", 2],
+
+                    ["Rare", 4, "Sol", "10d10", 100],
+                    ["Rare", 4, "Rations", "1d6", 20],
+                    ["Rare", 4, "Contrat", "1", 1],
+                    ["Rare", 4, "Dague (à identifier - Qualité 2)", "1", 2],
+
+                    ["Très rare", 0.9, "Sol", "15d10", 100],
+                    ["Très rare", 0.9, "Contrat", "1", 5],
+                    ["Très rare", 0.9, "Denier Voilé", "1", 2],
+
+                    ["Légendaire", 0.1, "Sol", "20d10", 100],
+                    ["Légendaire", 0.1, "Denier Voilé", "1", 5],
+                    ["Légendaire", 0.1, "Contrat", "1", 10],
+                    ["Légendaire", 0.1, "Dague (à identifier - Qualité 2)", "1", 10]
+                ]
+            },
+            "Lieutenant": {
+                meridiens: {
+                    domination: [4, 9], savoir: [3, 5], communication: [1, 3],
+                    puissance: [3, 5], mouvement: [8, 9], resilience: [2, 6]
+                },
+                equipementEssentiel: {
+                    arme: [
+                        ["Dague (Qualité 0)", 15],
+                        ["Sarbacane (Qualité 0)", 15],
+                        ["Couteau de lancer (Qualité 1)", 10],
+                        ["Couteau (Qualité 1)", 10],
+                        ["Khopesh (Qualité 1)", 10],
+                        ["Épée courte (Qualité 1)", 10],
+                        ["Rapière (Qualité 1)", 5],
+                        ["Shuriken (Qualité 1)", 5],
+                        ["Sabre (Qualité 1)", 5],
+                        ["Kama (Qualité 1)", 5],
+                        ["Double-lame (à identifier - Qualité 2)", 2],
+                        ["Shuriken (à identifier - Qualité 2)", 2],
+                        ["Grand cracheur (à identifier - Qualité 2)", 0.8],
+                        ["Dague (à identifier - Qualité 2)", 0.2]
+                    ],
+                    tenue: [
+                        ["Bottes aux Semelles de Brume", 10],
+                        ["Tunique des Rivières Tressées", 10],
+                        ["Tenue de l'Adepte de l'Araignée", 10],
+                        ["Gants de la Lune Obscure", 10],
+                        ["Tunique noire usée", 30],
+                        ["Botte de la Convergence noire", 5],
+                        ["Capuche de la Lune Obscure", 5],
+                        ["Gantelets de l'Aigle de Nuit", 5],
+                        ["Heaume de Brise-Peste", 5],
+                        ["Diadème des Songes", 1],
+                        ["Jambières de l'Aigle de Nuit", 5],
+                        ["Protège-épaules de l'Aigle de Nuit", 4]
+                    ]
+                },
+                butinSupplementaire: [
+                    ["Commun", 80, "Sol", "5d10", 100],
+                    ["Commun", 80, "Rations", "1d4", 10],
+                    ["Commun", 80, "Contrat", "1", 5],
+                    ["Commun", 80, "Bourse supplémentaire", "20d10", 5],
+                    ["Commun", 80, "Denier Voilé", "1", 1],
+                    
+                    ["Incommun", 15, "Sol", "10d10", 100],
+                    ["Incommun", 15, "Contrat", "1", 5],
+                    ["Incommun", 15, "Bourse supplémentaire", "40d10", 10],
+                    ["Incommun", 15, "Denier Voilé", "1", 1],
+
+                    ["Rare", 4, "Sol", "15d10", 100],
+                    ["Rare", 4, "Denier Voilé", "1", 2],
+                    ["Rare", 4, "Contrat", "1", 10],
+                    ["Rare", 4, "Dague (à identifier - Qualité 2)", "1", 10],
+
+                    ["Très rare", 0.9, "Sol", "20d10", 100],
+                    ["Très rare", 0.9, "Denier Voilé", "1", 5],
+                    ["Très rare", 0.9, "Contrat", "1", 15],
+                    ["Très rare", 0.9, "Shuriken (à identifier - Qualité 3)", "1", 15],
+
+                    ["Légendaire", 0.1, "Sol", "5d100", 100],
+                    ["Légendaire", 0.1, "Denier Voilé", "1", 10],
+                    ["Légendaire", 0.1, "Sifflement de la Mort", "1", 10],
+                    ["Légendaire", 0.1, "Couteau (à identifier - Qualité 3)", "1", 20]
+                ]
+            },
+            "Némésis": {
+                meridiens: {
+                    domination: [8, 12], savoir: [2, 7], communication: [3, 8],
+                    puissance: [5, 8], mouvement: [9, 15], resilience: [5, 7]
+                },
+                equipementEssentiel: {
+                    arme: [
+
+                        ["Dague (à identifier - Qualité 4)", 8],
+                        ["Sarbacane (à identifier - Qualité 4)", 8],
+                        ["Couteau de lancer (à identifier - Qualité 4)", 8],
+                        ["Couteau (à identifier - Qualité 4)", 8],
+                        ["Khopesh (à identifier - Qualité 3)", 8],
+                        ["Épée courte (à identifier - Qualité 3)", 8],
+                        ["Rapière (à identifier - Qualité 3)", 8],
+                        ["Shuriken (à identifier - Qualité 4)", 8],
+                        ["Sabre (à identifier - Qualité 3)", 8],
+                        ["Kama (à identifier - Qualité 4)", 8],
+                        ["Double-lame (à identifier - Qualité 3)", 5],
+                        ["Épée longue (à identifier - Qualité 3)", 5],
+                        ["Kama (à identifier - Qualité 3)", 5],
+                        ["Hallebarde rétractable (à identifier - Qualité 3)", 5]
+                    ],
+                    tenue: [
+                        ["Tenue de l'Adepte de l'Araignée", 25],
+                        ["Bottes aux Semelles de Brume", 25],
+                        ["Protège-épaules de l'Aigle de Nuit", 10],
+                        ["Casque de l'Aigle de Nuit", 10],
+                        ["Gantelets de l'Aigle de Nuit", 10],
+                        ["Masque du Souffle Ancien", 10],
+                        ["Jambières de l'Aigle de Nuit", 3],
+                        ["Capuche de la Lune Obscure", 2],
+                        ["Gantelets de l'Aigle de Nuit", 2],
+                        ["Heaume de Brise-Peste", 1],
+                        ["Diadème des Songes", 1],
+                        ["Jambières de l'Aigle de Nuit", 0.5],
+                        ["Protège-épaules de l'Aigle de Nuit", 0.5]
+                    ]
+                },
+                butinSupplementaire: [
+                    ["Commun", 80, "Sol", "5d100", 100],
+                    ["Commun", 80, "Potion (à identifier - Qualité 2)", "2", 80],
+                    ["Commun", 80, "Anneau (à identifier - Qualité 1)", "1", 80],
+                    ["Commun", 80, "Contrat", "1", 50],
+                    ["Commun", 80, "Bourse supplémentaire", "20d10", 80],
+                    ["Commun", 80, "Sifflement de la Mort", "1", 30],
+                    ["Commun", 80, "Denier Voilé", "1", 30],
+                    
+                    ["Incommun", 15, "Sol", "10d100", 100],
+                    ["Incommun", 15, "Shuriken (à identifier - Qualité 3)", "1", 70],
+                    ["Incommun", 15, "Contrat", "1", 70],
+                    ["Incommun", 15, "Bourse supplémentaire", "20d100", 70],
+                    ["Incommun", 15, "Potion (à identifier - Qualité 2)", "1d4", 100],
+                    ["Incommun", 15, "Sifflement de la Mort", "1", 50],
+                    ["Incommun", 15, "Denier Voilé", "1", 50],
+
+
+                    ["Rare", 4, "Sol", "15d100", 100],
+                    ["Rare", 4, "Contrat", "1", 70],
+                    ["Rare", 4, "Documents compromettants", "1", 70],
+                    ["Rare", 4, "Sifflement de la Mort", "1", 70],
+                    ["Rare", 4, "Bourse supplémentaire", "20d100", 100],
+                    ["Rare", 4, "Potion (à identifier - Qualité 3)", "2", 100],
+                    ["Rare", 4, "Denier Voilé", "1", 70],
+
+                    ["Très rare", 0.9, "Sol", "20d100", 100],
+                    ["Très rare", 0.9, "Contrat", "1", 100],
+                    ["Très rare", 0.9, "Potion (à identifier - Qualité 3)", "1d4", 100],
+                    ["Très rare", 0.9, "Documents compromettants", "1", 80],
+                    ["Très rare", 0.9, "Petit coffre fermé", "1", 80],
+                    ["Très rare", 0.9, "Denier Voilé", "1", 80],
+                    ["Très rare", 0.9, "Sifflement de la Mort", "1", 80],
+
+                    ["Légendaire", 0.1, "Sol", "30d100", 100],
+                    ["Légendaire", 0.1, "Sifflement de la Mort", "1", 90],
+                    ["Légendaire", 0.1, "Contrat", "1", 100],
+                    ["Légendaire", 0.1, "Documents compromettants", "1", 90],
+                    ["Légendaire", 0.1, "Petit coffre fermé", "1", 90],
+                    ["Légendaire", 0.1, "Potion (à identifier - Qualité 3)", "1", 100],
+                    ["Légendaire", 0.1, "Bourse supplémentaire", "20d100", 100],
+                    ["Légendaire", 0.1, "Denier Voilé", "1", 100],
+                    ["Légendaire", 0.1, "Pierre de Vrill (à identifier - Qualité 4)", "1", 90]
+                ]
+            },
+        },
+        "Chaman": {
+            "Sbire": {
+                meridiens: {
+                    domination: [1, 3], savoir: [2, 3], communication: [1, 2],
+                    puissance: [1, 1], mouvement: [1, 2], resilience: [1, 2]
+                },
+                equipementEssentiel: {
+                    arme: [
+                        ["Dague (Qualité 0)", 35],
+                        ["Bâton (Qualité 0)", 35],
+                        ["Couteau (Qualité 0)", 15],
+                        ["Lance (Qualité 0)", 5],
+                        ["Épée courte (Qualité 0)", 6],
+                        ["Javeline (Qualité 0)", 1],
+                        ["Sabre (Qualité 0)", 1],
+                        ["Hallebarde rétractable (Qualité 0)", 1],
+                        ["Double-lame (à identifier - Qualité 1)", 1]
+                    ],
+                    tenue: [
+                        ["Vêtements en lambeaux", 50],
+                        ["Vêtements sales", 40],
+                        ["Botte d'aventurier", 2.5],
+                        ["Tenue Kallpa d'école", 6],
+                        ["Diadème des Songes", 0.5],
+                        ["Protège-bras du Dévoreur de Songes", 0.5],
+                        ["Masque du Dévoreur de Songes", 0.5]
+                    ]
+                },
+                butinSupplementaire: [
+                    ["Commun", 80, "Sol", "2d6", 100],
+                    ["Commun", 80, "Rations", "1", 10],
+                    ["Commun", 80, "Sacoche à composantes", "1", 5],
+                    ["Commun", 80, "Sacha Inchi", "1", 2],
+                    ["Commun", 80, "Absinthe", "1", 2],
+                    ["Commun", 80, "Belladone", "1", 2],
+                    ["Commun", 80, "Digitale", "1", 2],
+                    ["Commun", 80, "Passiflore", "1", 2],
+                    ["Commun", 80, "Yopo", "1", 2],
+                    ["Commun", 80, "Ginseng", "1", 2],
+                    ["Commun", 80, "Feuille d'Harvatat", "1", 1],
+
+                    ["Incommun", 15, "Sol", "3d10", 100],
+                    ["Incommun", 15, "Rations", "1d4", 10],
+                    ["Incommun", 15, "Sacoche à composantes", "1", 5],
+                    ["Incommun", 15, "Sacha Inchi", "1", 5],
+                    ["Incommun", 15, "Absinthe", "1", 5],
+                    ["Incommun", 15, "Belladone", "1", 5],
+                    ["Incommun", 15, "Digitale", "1", 5],
+                    ["Incommun", 15, "Passiflore", "1", 5],
+                    ["Incommun", 15, "Yopo", "1", 5],
+                    ["Incommun", 15, "Ginseng", "1", 5],
+                    ["Incommun", 15, "Feuille d'Harvatat", "1", 2],
+
+                    ["Rare", 4, "Sol", "5d10", 100],
+                    ["Rare", 4, "Rations", "1", 20],
+                    ["Rare", 4, "Sacha Inchi", "1", 5],
+                    ["Rare", 4, "Absinthe", "1", 5],
+                    ["Rare", 4, "Belladone", "1", 5],
+                    ["Rare", 4, "Digitale", "1", 5],
+                    ["Rare", 4, "Passiflore", "1", 5],
+                    ["Rare", 4, "Yopo", "1", 5],
+                    ["Rare", 4, "Ginseng", "1", 5],
+                    ["Rare", 4, "Feuille d'Harvatat", "1", 2],
+                    ["Rare", 4, "Boucle d'oreille", "1", 20],
+                    ["Rare", 4, "Anneau (à identifier - Qualité 1)", "1", 15],
+
+                    ["Très rare", 0.9, "Sol", "10d10", 100],
+                    ["Très rare", 0.9, "Kit d'herboriste", "1", 5],
+                    ["Très rare", 0.9, "Sang de lézard", "1", 10],
+                    ["Très rare", 0.9, "Sacha Inchi", "1", 10],
+                    ["Très rare", 0.9, "Absinthe", "1", 10],
+                    ["Très rare", 0.9, "Belladone", "1", 10],
+                    ["Très rare", 0.9, "Digitale", "1", 10],
+                    ["Très rare", 0.9, "Passiflore", "1", 10],
+                    ["Très rare", 0.9, "Yopo", "1", 10],
+                    ["Très rare", 0.9, "Ginseng", "1", 10],
+                    ["Très rare", 0.9, "Feuille d'Harvatat", "1", 5],
+
+                    ["Légendaire", 0.1, "Sol", "15d10", 100],
+                    ["Légendaire", 0.1, "Sacha Inchi", "1d4", 10],
+                    ["Légendaire", 0.1, "Absinthe", "1d4", 10],
+                    ["Légendaire", 0.1, "Belladone", "1d4", 10],
+                    ["Légendaire", 0.1, "Digitale", "1d4", 10],
+                    ["Légendaire", 0.1, "Passiflore", "1d4", 10],
+                    ["Légendaire", 0.1, "Yopo", "1d4", 10],
+                    ["Légendaire", 0.1, "Ginseng", "1d4", 10],
+                    ["Légendaire", 0.1, "Feuille d'Harvatat", "1d4", 10]
+                ]
+            },
+            "Spécialiste": {
+                meridiens: {
+                    domination: [2, 6], savoir: [3, 7], communication: [2, 4],
+                    puissance: [1, 2], mouvement: [2, 3], resilience: [1, 2]
+                },
+                equipementEssentiel: {
+                    arme: [
+                        ["Dague (à identifier - Qualité 1)", 35],
+                        ["Bâton (à identifier - Qualité 1)", 35],
+                        ["Couteau (à identifier - Qualité 1)", 15],
+                        ["Massue (sceptre) (à identifier - Qualité 1)", 5],
+                        ["Épée courte (à identifier - Qualité 1)", 6],
+                        ["Javeline (à identifier - Qualité 1)", 1],
+                        ["Baton (à identifier - Qualité 2)", 1],
+                        ["Hallebarde rétractable (à identifier - Qualité 2)", 1],
+                        ["Double-lame (à identifier - Qualité 2)", 1]
+                    ],
+                    tenue: [
+                        ["Vêtements sales", 25],
+                        ["Vêtements sales", 25],
+                        ["Protège-bras du Dévoreur de Songes", 10],
+                        ["Masque du Dévoreur de Songes", 10],
+                        ["Botte d'aventurier", 10],
+                        ["Tenue Yachay d'école", 18],
+                        ["Diadème des Songes", 1],
+                        ["Protège-bras du Dévoreur de Songes", 0.5],
+                        ["Masque du Dévoreur de Songes", 0.5]
+                    ]
+                },
+                butinSupplementaire: [
+                    ["Commun", 80, "Sol", "3d10", 100],
+                    ["Commun", 80, "Rations", "1d4", 10],
+                    ["Commun", 80, "Sacoche à composantes", "1", 10],
+                    ["Commun", 80, "Seringue vide", "1", 2],
+                    ["Commun", 80, "Sacha Inchi", "1d4", 2],
+                    ["Commun", 80, "Absinthe", "1d4", 2],
+                    ["Commun", 80, "Belladone", "1d4", 2],
+                    ["Commun", 80, "Digitale", "1d4", 2],
+                    ["Commun", 80, "Passiflore", "1d4", 2],
+                    ["Commun", 80, "Yopo", "1d4", 2],
+                    ["Commun", 80, "Ginseng", "1d4", 2],
+                    ["Commun", 80, "Feuille d'Harvatat", "1d4", 2],
+                    ["Commun", 80, "Page du Codex - Botanica", "1", 1],
+                    
+                    ["Incommun", 15, "Sol", "5d10", 100],
+                    ["Incommun", 15, "Sacoche à composantes", "1", 20],
+                    ["Incommun", 15, "Seringue vide", "1", 10],
+                    ["Incommun", 15, "Sacha Inchi", "1d4", 2],
+                    ["Incommun", 15, "Absinthe", "1d4", 2],
+                    ["Incommun", 15, "Belladone", "1d4", 2],
+                    ["Incommun", 15, "Digitale", "1d4", 2],
+                    ["Incommun", 15, "Passiflore", "1d4", 2],
+                    ["Incommun", 15, "Yopo", "1d4", 2],
+                    ["Incommun", 15, "Ginseng", "1d4", 2],
+                    ["Incommun", 15, "Feuille d'Harvatat", "1d4", 2],
+                    ["Incommun", 15, "Potion (à identifier - Qualité 1)", "2", 20],
+                    ["Incommun", 15, "Page du Codex - Botanica", "1", 2],
+
+                    ["Rare", 4, "Sol", "10d10", 100],
+                    ["Rare", 4, "Sacha Inchi", "1d4", 2],
+                    ["Rare", 4, "Absinthe", "1d4", 2],
+                    ["Rare", 4, "Belladone", "1d4", 2],
+                    ["Rare", 4, "Digitale", "1d4", 2],
+                    ["Rare", 4, "Passiflore", "1d4", 2],
+                    ["Rare", 4, "Yopo", "1d4", 2],
+                    ["Rare", 4, "Ginseng", "1d4", 2],
+                    ["Rare", 4, "Feuille d'Harvatat", "1d4", 2],
+                    ["Rare", 4, "Potion (à identifier - Qualité 2)", "1", 2],
+                    ["Rare", 4, "Page du Codex - Botanica", "1", 2],
+
+                    ["Très rare", 0.9, "Sol", "15d10", 100],
+                    ["Très rare", 0.9, "Dague (à identifier - Qualité 2)", "2", 5],
+                    ["Très rare", 0.9, "Page du Codex - Botanica", "1", 5],
+                    ["Très rare", 0.9, "Kit d'herboriste", "1", 5],
+                    ["Très rare", 0.9, "Sang de lézard", "1", 20],
+                    ["Très rare", 0.9, "Sacha Inchi", "1d4", 5],
+                    ["Très rare", 0.9, "Absinthe", "1d4", 5],
+                    ["Très rare", 0.9, "Belladone", "1d4", 5],
+                    ["Très rare", 0.9, "Digitale", "1d4", 5],
+                    ["Très rare", 0.9, "Passiflore", "1d4", 5],
+                    ["Très rare", 0.9, "Yopo", "1d4", 5],
+                    ["Très rare", 0.9, "Ginseng", "1d4", 5],
+                    ["Très rare", 0.9, "Feuille d'Harvatat", "1d4", 5],
+
+                    ["Légendaire", 0.1, "Sol", "20d10", 100],
+                    ["Légendaire", 0.1, "Sacha Inchi", "1d4", 10],
+                    ["Légendaire", 0.1, "Absinthe", "1d4", 10],
+                    ["Légendaire", 0.1, "Belladone", "1d4", 10],
+                    ["Légendaire", 0.1, "Digitale", "1d4", 10],
+                    ["Légendaire", 0.1, "Passiflore", "1d4", 10],
+                    ["Légendaire", 0.1, "Yopo", "1d4", 10],
+                    ["Légendaire", 0.1, "Ginseng", "1d4", 10],
+                    ["Légendaire", 0.1, "Feuille d'Harvatat", "1d4", 10],
+                    ["Légendaire", 0.1, "Potion (à identifier - Qualité 3)", "2", 10]
+                    ["Légendaire", 0.1, "Page du Codex - Botanica", "1", 10]
+                ]
+            },
+            "Lieutenant": {
+                meridiens: {
+                    domination: [5, 7], savoir: [6, 9], communication: [3, 5],
+                    puissance: [2, 5], mouvement: [4, 6], resilience: [2, 4]
+                },
+                equipementEssentiel: {
+                    arme: [
+                        ["Dague (à identifier - Qualité 2)", 35],
+                        ["Bâton (à identifier - Qualité 2)", 35],
+                        ["Couteau (à identifier - Qualité 2)", 15],
+                        ["Massue (sceptre) (à identifier - Qualité 2)", 5],
+                        ["Épée courte (à identifier - Qualité 2)", 6],
+                        ["Javeline (à identifier - Qualité 2)", 1],
+                        ["Massue (sceptre) (à identifier - Qualité 3)", 1],
+                        ["Hallebarde rétractable (à identifier - Qualité 3)", 1],
+                        ["Double-lame (à identifier - Qualité 3)", 1]
+                    ],
+                    tenue: [
+                        ["Vêtements sales", 15],
+                        ["Vêtements sales", 15],
+                        ["Protège-bras du Dévoreur de Songes", 10],
+                        ["Masque du Dévoreur de Songes", 10],
+                        ["Botte d'aventurier", 10],
+                        ["Tenue Sumaq d'école", 18],
+                        ["Diadème des Songes", 1],
+                        ["Protège-bras du Dévoreur de Songes", 0.5],
+                        ["Masque du Dévoreur de Songes", 0.5]
+                    ]
+                },
+                butinSupplementaire: [
+                    ["Commun", 80, "Sol", "5d10", 100],
+                    ["Commun", 80, "Seringue vide", "1", 15],
+                    ["Commun", 80, "Potion (à identifier - Qualité 2)", "1", 2],
+                    ["Commun", 80, "Sacha Inchi", "1d4", 10],
+                    ["Commun", 80, "Absinthe", "1d4", 10],
+                    ["Commun", 80, "Belladone", "1d4", 10],
+                    ["Commun", 80, "Digitale", "1d4", 10],
+                    ["Commun", 80, "Passiflore", "1d4", 10],
+                    ["Commun", 80, "Yopo", "1d4", 10],
+                    ["Commun", 80, "Ginseng", "1d4", 10],
+                    ["Commun", 80, "Feuille d'Harvatat", "1d4", 10],
+                    ["Commun", 80, "Page du Codex - Botanica", "1", 2],
+                    
+                    ["Incommun", 15, "Sol", "10d10", 100],
+                    ["Incommun", 15, "Seringue vide", "1", 20],
+                    ["Incommun", 15, "Potion (à identifier - Qualité 3)", "2", 2],
+                    ["Incommun", 15, "Sacoche à composantes", "1", 20],
+                    ["Incommun", 15, "Sacha Inchi", "1d4", 10],
+                    ["Incommun", 15, "Absinthe", "1d4", 10],
+                    ["Incommun", 15, "Belladone", "1d4", 10],
+                    ["Incommun", 15, "Digitale", "1d4", 10],
+                    ["Incommun", 15, "Passiflore", "1d4", 10],
+                    ["Incommun", 15, "Yopo", "1d4", 10],
+                    ["Incommun", 15, "Ginseng", "1d4", 10],
+                    ["Incommun", 15, "Feuille d'Harvatat", "1d4", 10],
+                    ["Incommun", 15, "Potion (à identifier - Qualité 1)", "2", 20],
+                    ["Incommun", 15, "Page du Codex - Botanica", "1", 5],
+
+                    ["Rare", 4, "Sol", "15d10", 100],
+                    ["Rare", 4, "Rations", "1d6", 20],
+                    ["Rare", 4, "Potion (à identifier - Qualité 2)", "1d4", 10],
+                    ["Rare", 4, "Sacha Inchi", "1d4", 10],
+                    ["Rare", 4, "Absinthe", "1d4", 10],
+                    ["Rare", 4, "Belladone", "1d4", 10],
+                    ["Rare", 4, "Digitale", "1d4", 10],
+                    ["Rare", 4, "Passiflore", "1d4", 10],
+                    ["Rare", 4, "Yopo", "1d4", 10],
+                    ["Rare", 4, "Ginseng", "1d4", 10],
+                    ["Rare", 4, "Feuille d'Harvatat", "1d4", 10],
+                    ["Rare", 4, "Page du Codex - Botanica", "1", 15],
+
+                    ["Très rare", 0.9, "Sol", "20d10", 100],
+                    ["Très rare", 0.9, "Page du Codex - Botanica", "1", 15],
+                    ["Très rare", 0.9, "Potion (à identifier - Qualité 3)", "1d4", 15],
+                    ["Très rare", 0.9, "Kit d'herboriste", "1", 15],
+                    ["Très rare", 0.9, "Sang de lézard", "1", 40],
+                    ["Très rare", 0.9, "Sacha Inchi", "1d4", 15],
+                    ["Très rare", 0.9, "Absinthe", "1d4", 15],
+                    ["Très rare", 0.9, "Belladone", "1d4", 15],
+                    ["Très rare", 0.9, "Digitale", "1d4", 15],
+                    ["Très rare", 0.9, "Passiflore", "1d4", 15],
+                    ["Très rare", 0.9, "Yopo", "1d4", 15],
+                    ["Très rare", 0.9, "Ginseng", "1d4", 15],
+                    ["Très rare", 0.9, "Feuille d'Harvatat", "1d4", 15],
+
+                    ["Légendaire", 0.1, "Sol", "5d100", 100],
+                    ["Légendaire", 0.1, "Potion (à identifier - Qualité 4)", "1d4", 10]
+                    ["Légendaire", 0.1, "Sacha Inchi", "1d4", 20],
+                    ["Légendaire", 0.1, "Absinthe", "1d4", 20],
+                    ["Légendaire", 0.1, "Belladone", "1d4", 20],
+                    ["Légendaire", 0.1, "Digitale", "1d4", 20],
+                    ["Légendaire", 0.1, "Passiflore", "1d4", 20],
+                    ["Légendaire", 0.1, "Yopo", "1d4", 20],
+                    ["Légendaire", 0.1, "Ginseng", "1d4", 20],
+                    ["Légendaire", 0.1, "Feuille d'Harvatat", "1d4", 20],
+                    ["Légendaire", 0.1, "Potion (à identifier - Qualité 3)", "1d4", 20]
+                    ["Légendaire", 0.1, "Page du Codex - Botanica", "1", 20]
+                ]
+            },
+            "Némésis": {
+                meridiens: {
+                    domination: [8, 12], savoir: [2, 17], communication: [5, 9],
+                    puissance: [3, 7], mouvement: [6, 9], resilience: [5, 7]
+                },
+                equipementEssentiel: {
+                    arme: [
+                        ["Dague (à identifier - Qualité 4)", 35],
+                        ["Bâton (à identifier - Qualité 4)", 35],
+                        ["Couteau (à identifier - Qualité 4)", 15],
+                        ["Massue (sceptre) (à identifier - Qualité 4)", 10],
+                        ["Dague (à identifier - Qualité 3)", 1],
+                        ["Bâton (à identifier - Qualité 3)", 1],
+                        ["Massue (sceptre) (à identifier - Qualité 3)", 1],
+                        ["Hallebarde rétractable (à identifier - Qualité 4)", 1],
+                        ["Double-lame (à identifier - Qualité 4)", 1]
+                    ],
+                    tenue: [
+                        ["Masque du Dévoreur de Songes", 15],
+                        ["Tenue du Bois Fossile", 15],
+                        ["Protège-bras du Dévoreur de Songes", 10],
+                        ["Tenue Qhapaq d'école", 50],
+                        ["Diadème des Songes", 10],
+                    ]
+                },
+                butinSupplementaire: [
+                    ["Commun", 80, "Sol", "5d100", 100],
+                    ["Commun", 80, "Botte d'aventurier", "1", 70],
+                    ["Commun", 80, "Potion (à identifier - Qualité 4)", "1d4", 30],
+                    ["Commun", 80, "Sacha Inchi", "1d4", 20],
+                    ["Commun", 80, "Absinthe", "1d4", 20],
+                    ["Commun", 80, "Belladone", "1d4", 20],
+                    ["Commun", 80, "Digitale", "1d4", 20],
+                    ["Commun", 80, "Passiflore", "1d4", 20],
+                    ["Commun", 80, "Yopo", "1d4", 20],
+                    ["Commun", 80, "Ginseng", "1d4", 20],
+                    ["Commun", 80, "Feuille d'Harvatat", "1d4", 20],
+                    ["Commun", 80, "Page du Codex - Botanica", "1", 70],
+                    
+                    ["Incommun", 15, "Sol", "10d100", 100],
+                    ["Incommun", 15, "Protège-bras du Dévoreur de Songes", "1", 70],
+                    ["Incommun", 15, "Potion (à identifier - Qualité 4)", "1d4", 50],
+                    ["Incommun", 15, "Sacoche à composantes", "1", 100],
+                    ["Incommun", 15, "Sacha Inchi", "1d4", 30],
+                    ["Incommun", 15, "Absinthe", "1d4", 30],
+                    ["Incommun", 15, "Belladone", "1d4", 30],
+                    ["Incommun", 15, "Digitale", "1d4", 30],
+                    ["Incommun", 15, "Passiflore", "1d4", 30],
+                    ["Incommun", 15, "Yopo", "1d4", 30],
+                    ["Incommun", 15, "Ginseng", "1d4", 30],
+                    ["Incommun", 15, "Feuille d'Harvatat", "1d4", 30],
+                    ["Incommun", 15, "Potion (à identifier - Qualité 1)", "1d6", 100],
+                    ["Incommun", 15, "Page du Codex - Botanica", "1", 70],
+
+                    ["Rare", 4, "Sol", "15d100", 100],
+                    ["Rare", 4, "Protège-bras du Dévoreur de Songes", "1", 90],
+                    ["Rare", 4, "Tenue Apu (école à définir)", "1", 10],
+                    ["Rare", 4, "Potion (à identifier - Qualité 2)", "1d4", 100],
+                    ["Rare", 4, "Sacha Inchi", "1d6", 30],
+                    ["Rare", 4, "Absinthe", "1d6", 30],
+                    ["Rare", 4, "Belladone", "1d6", 30],
+                    ["Rare", 4, "Digitale", "1d6", 30],
+                    ["Rare", 4, "Passiflore", "1d6", 30],
+                    ["Rare", 4, "Yopo", "1d6", 30],
+                    ["Rare", 4, "Ginseng", "1d6", 30],
+                    ["Rare", 4, "Feuille d'Harvatat", "1d6", 30],
+                    ["Rare", 4, "Page du Codex - Botanica", "1", 100],
+
+                    ["Très rare", 0.9, "Sol", "20d100", 100],
+                    ["Très rare", 0.9, "Page du Codex - Botanica", "1", 100],
+                    ["Très rare", 0.9, "Potion (à identifier - Qualité 3)", "1d4", 100],
+                    ["Très rare", 0.9, "Tenue Apu (école à définir)", "1", 50],
+                    ["Très rare", 0.9, "Sang de lézard", "1", 100],
+                    ["Très rare", 0.9, "Sacha Inchi", "1d6", 35],
+                    ["Très rare", 0.9, "Absinthe", "1d6", 35],
+                    ["Très rare", 0.9, "Belladone", "1d6", 35],
+                    ["Très rare", 0.9, "Digitale", "1d6", 35],
+                    ["Très rare", 0.9, "Passiflore", "1d6", 35],
+                    ["Très rare", 0.9, "Yopo", "1d6", 35],
+                    ["Très rare", 0.9, "Ginseng", "1d6", 35],
+                    ["Très rare", 0.9, "Feuille d'Harvatat", "1d6", 35],
+
+                    ["Légendaire", 0.1, "Sol", "30d100", 100],
+                    ["Légendaire", 0.1, "Potion (à identifier - Qualité 4)", "1d4", 80]
+                    ["Légendaire", 0.1, "Tenue Apu (école à définir)", "1", 90],
+                    ["Légendaire", 0.1, "Sacha Inchi", "1d8", 50],
+                    ["Légendaire", 0.1, "Absinthe", "1d8", 50],
+                    ["Légendaire", 0.1, "Belladone", "1d8", 50],
+                    ["Légendaire", 0.1, "Digitale", "1d8", 50],
+                    ["Légendaire", 0.1, "Passiflore", "1d8", 50],
+                    ["Légendaire", 0.1, "Yopo", "1d8", 50],
+                    ["Légendaire", 0.1, "Ginseng", "1d8", 50],
+                    ["Légendaire", 0.1, "Feuille d'Harvatat", "1d8", 50],
+                    ["Légendaire", 0.1, "Potion (à identifier - Qualité 3)", "1d4", 100]
+                    ["Légendaire", 0.1, "Page du Codex - Botanica", "1", 100]
+                ]
+            },
+        },
+        "Cultiste": {
+            "Sbire": {
+                meridiens: {
+                    domination: [1, 4], savoir: [1, 3], communication: [1, 2],
+                    puissance: [1, 1], mouvement: [1, 2], resilience: [1, 2]
+                },
+                equipementEssentiel: {
+                    arme: [
+                        ["Dague (Qualité 0)", 35],
+                        ["Couteau (Qualité 0)", 35],
+                        ["Épée courte (Qualité 0)", 15],
+                        ["Urumi (Qualité 0)", 5],
+                        ["Couteau de lancer (Qualité 0)", 8],
+                        ["Fouet (à identifier - Qualité 1)", 1],
+                        ["Double-lame (à identifier - Qualité 1)", 1]
+                    ],
+                    tenue: [
+                        ["Vêtements en lambeaux", 30],
+                        ["Vêtements sales", 30],
+                        ["Tenue de cultiste", 5],
+                        ["Vêtements sombre", 30],
+                        ["Gantelets aux Griffes d’Ombre", 2],
+                        ["Protège-bras du Dévoreur de Songes", 1],
+                        ["Robe de la Convergence noire", 2]
+                    ]
+                },
+                butinSupplementaire: [
+                    ["Commun", 80, "Sol", "2d6", 100],
+                    ["Commun", 80, "Os de rongeurs", "1", 10],
+                    ["Commun", 80, "Ossements gravés", "1", 5],
+
+                    ["Incommun", 15, "Sol", "3d10", 100],
+                    ["Incommun", 15, "Flasque de vin mêlé de sang", "1", 10],
+                    ["Incommun", 15, "Ossements gravés", "1", 5],
+
+                    ["Rare", 4, "Sol", "5d10", 100],
+                    ["Rare", 4, "Rations", "1d6", 20],
+                    ["Rare", 4, "Ossements gravés", "1", 10],
+                    ["Rare", 4, "Idole cultiste", "1", 5],
+
+                    ["Très rare", 0.9, "Sol", "10d10", 100],
+                    ["Très rare", 0.9, "Idole cultiste", "1", 5],
+                    ["Très rare", 0.9, "Page du Liber Mortiferae Stillæ", "1", 2],
+
+                    ["Légendaire", 0.1, "Sol", "15d10", 100],
+                    ["Légendaire", 0.1, "Idole cultiste", "1", 10],
+                    ["Légendaire", 0.1, "Page du Liber Mortiferae Stillæ", "1", 5],
+                    ["Légendaire", 0.1, "Page du Codex Umbrae Aeternae", "1", 5]
+                ]
+            },
+            "Spécialiste": {
+                meridiens: {
+                    domination: [3, 8], savoir: [2, 6], communication: [1, 5],
+                    puissance: [1, 2], mouvement: [1, 3], resilience: [1, 3]
+                },
+                equipementEssentiel: {
+                    arme: [
+                        ["Dague (Qualité 1)", 25],
+                        ["Couteau (Qualité 1)", 25],
+                        ["Épée courte (Qualité 1)", 15],
+                        ["Urumi (Qualité 1)", 15],
+                        ["Couteau de lancer (Qualité 1)", 13],
+                        ["Fouet (à identifier - Qualité 2)", 6],
+                        ["Double-lame (à identifier - Qualité 2)", 1]
+                    ],
+                    tenue: [
+                        ["Vêtements en lambeaux", 20],
+                        ["Vêtements sales", 20],
+                        ["Tenue de cultiste", 10],
+                        ["Vêtements sombre", 20],
+                        ["Gantelets aux Griffes d’Ombre", 10],
+                        ["Protège-bras du Dévoreur de Songes", 10],
+                        ["Robe de la Convergence noire", 10]
+                    ]
+                },
+                butinSupplementaire: [
+                    ["Commun", 80, "Sol", "3d10", 100],
+                    ["Commun", 80, "Flasque de vin mêlé de sang", "1", 10],
+                    ["Commun", 80, "Ossements gravés", "1", 5],
+
+                    ["Incommun", 15, "Sol", "5d10", 100],
+                    ["Incommun", 15, "Flasque de vin mêlé de sang", "1", 10],
+                    ["Incommun", 15, "Ossements gravés", "1", 5],
+
+                    ["Rare", 4, "Sol", "10d10", 100],
+                    ["Rare", 4, "Rations", "1d6", 20],
+                    ["Rare", 4, "Anneau de la vision claire", "1", 2],
+                    ["Rare", 4, "Idole cultiste", "1", 5],
+
+                    ["Très rare", 0.9, "Sol", "15d10", 100],
+                    ["Très rare", 0.9, "Idole cultiste", "1", 10],
+                    ["Très rare", 0.9, "Anneau de la vision claire", "1", 5],
+                    ["Très rare", 0.9, "Page du Liber Mortiferae Stillæ", "1", 5],
+
+                    ["Légendaire", 0.1, "Sol", "20d10", 100],
+                    ["Légendaire", 0.1, "Anneau de la vision claire", "1", 10],
+                    ["Légendaire", 0.1, "Page du Liber Mortiferae Stillæ", "1", 10]
+                    ["Légendaire", 0.1, "Page du Codex Umbrae Aeternae", "1", 10]
+                ]
+            },
+            "Lieutenant": {
+                meridiens: {
+                    domination: [7, 9], savoir: [5, 7], communication: [2, 4],
+                    puissance: [1, 3], mouvement: [3, 6], resilience: [3, 6]
+                },
+                equipementEssentiel: {
+                    arme: [
+                        ["Dague (Qualité 2)", 15],
+                        ["Couteau (Qualité 2)", 15],
+                        ["Épée courte (Qualité 2)", 15],
+                        ["Urumi (Qualité 2)", 15],
+                        ["Couteau de lancer (Qualité 2)", 15],
+                        ["Fouet (à identifier - Qualité 3)", 15],
+                        ["Double-lame (à identifier - Qualité 3)", 10]
+                    ],
+                    tenue: [
+                        ["Vêtements sombre", 30],
+                        ["Botte de la Convergence noire", 10],
+                        ["Capuche de la Convergence noire", 10],
+                        ["Tenue de cultiste", 20],
+                        ["Gantelets aux Griffes d’Ombre", 10],
+                        ["Protège-bras du Dévoreur de Songes", 10],
+                        ["Robe de la Convergence noire", 10]
+                    ]
+                },
+                butinSupplementaire: [
+                    ["Commun", 80, "Sol", "5d10", 100],
+                    ["Commun", 80, "Flasque de vin mêlé de sang", "1", 10],
+                    ["Commun", 80, "Ossements gravés", "1", 5],
+
+                    ["Incommun", 15, "Sol", "10d10", 100],
+                    ["Incommun", 15, "Flasque de vin mêlé de sang", "1", 10],
+                    ["Incommun", 15, "Ossements gravés", "1", 5],
+
+                    ["Rare", 4, "Sol", "15d10", 100],
+                    ["Rare", 4, "Rations", "1d6", 20],
+                    ["Rare", 4, "Anneau de la vision claire", "1", 10],
+                    ["Rare", 4, "Idole cultiste", "1", 10],
+
+                    ["Très rare", 0.9, "Sol", "20d10", 100],
+                    ["Très rare", 0.9, "Idole cultiste", "1", 15],
+                    ["Très rare", 0.9, "Anneau de la vision claire", "1", 15],
+                    ["Très rare", 0.9, "Page du Liber Mortiferae Stillæ", "1", 15],
+
+                    ["Légendaire", 0.1, "Sol", "5d100", 100],
+                    ["Légendaire", 0.1, "Anneau de la vision claire", "1", 20],
+                    ["Légendaire", 0.1, "Murmure d’obsidienne (Qualité 4+)", "1", 10],
+                    ["Légendaire", 0.1, "Page du Liber Mortiferae Stillæ", "1", 20]
+                    ["Légendaire", 0.1, "Page du Codex Umbrae Aeternae", "1", 20]
+                ]
+            },
+            "Némésis": {
+                meridiens: {
+                    domination: [12, 17], savoir: [6, 9], communication: [4, 8],
+                    puissance: [4, 7], mouvement: [6, 7], resilience: [6, 9]
+                },
+                equipementEssentiel: {
+                    arme: [
+                        ["Dague (Qualité 4)", 15],
+                        ["Couteau (Qualité 4)", 15],
+                        ["Épée courte (Qualité 4)", 15],
+                        ["Urumi (Qualité 4)", 15],
+                        ["Couteau de lancer (Qualité 4)", 15],
+                        ["Fouet (à identifier - Qualité 4)", 15],
+                        ["Double-lame (à identifier - Qualité 4)", 10]
+                    ],
+                    tenue: [
+                        ["Botte de la Convergence noire", 20],
+                        ["Capuche de la Convergence noire", 20],
+                        ["Tenue de cultiste", 10],
+                        ["Gantelets aux Griffes d’Ombre", 10],
+                        ["Protège-bras du Dévoreur de Songes", 20],
+                        ["Robe de la Convergence noire", 20]
+                    ]
+                },
+                butinSupplementaire: [
+                    ["Commun", 80, "Sol", "5d100", 100],
+                    ["Commun", 80, "Flasque de vin mêlé de sang", "1", 70],
+                    ["Commun", 80, "Idole cultiste", "1", 70],
+                    ["Commun", 80, "Anneau de la vision claire", "1", 50],
+                    ["Commun", 80, "Murmure d’obsidienne (Qualité 4+)", "1", 30],
+                    ["Commun", 80, "Ossements gravés", "1", 70],
+                    ["Commun", 80, "Page du Liber Mortiferae Stillæ", "1", 30],
+                    ["Commun", 80, "Page du Codex Umbrae Aeternae", "1", 30],
+
+                    ["Incommun", 15, "Sol", "10d100", 100],
+                    ["Incommun", 15, "Idole cultiste", "1", 100],
+                    ["Incommun", 15, "Flasque de vin mêlé de sang", "1", 100],
+                    ["Incommun", 15, "Anneau de la vision claire", "1", 70],
+                    ["Incommun", 15, "Murmure d’obsidienne (Qualité 4+)", "1", 50],
+                    ["Incommun", 15, "Ossements gravés", "1", 100],
+                    ["Incommun", 15, "Page du Codex Umbrae Aeternae", "1", 50],
+                    ["Incommun", 15, "Page du Liber Mortiferae Stillæ", "1", 50],
+
+                    ["Rare", 4, "Sol", "15d100", 100],
+                    ["Rare", 4, "Murmure d’obsidienne (Qualité 4+)", "1", 70],
+                    ["Rare", 4, "Murmure d’obsidienne ultime (Légendaire)", "1", 10],
+                    ["Rare", 4, "Idole cultiste", "1", 100],
+                    ["Rare", 4, "Anneau de la vision claire", "1", 100],
+                    ["Rare", 4, "Flasque de vin mêlé de sang", "1", 100],
+                    ["Rare", 4, "Page du Codex Umbrae Aeternae", "1", 70],
+                    ["Rare", 4, "Page du Liber Mortiferae Stillæ", "1", 70],
+
+                    ["Très rare", 0.9, "Sol", "20d100", 100],
+                    ["Très rare", 0.9, "Idole cultiste", "1", 100],
+                    ["Très rare", 0.9, "Murmure d’obsidienne ultime (Légendaire)", "1", 50],
+                    ["Très rare", 0.9, "Murmure d’obsidienne (Qualité 4+)", "1", 80],
+                    ["Très rare", 0.9, "Page du Codex Umbrae Aeternae", "1", 80],
+                    ["Très rare", 0.9, "Anneau de la vision claire", "1", 100],
+                    ["Très rare", 0.9, "Page du Liber Mortiferae Stillæ", "1", 100],
+
+                    ["Légendaire", 0.1, "Sol", "30d100", 100],
+                    ["Légendaire", 0.1, "Anneau de la vision claire", "1", 100],
+                    ["Légendaire", 0.1, "Murmure d’obsidienne ultime (Légendaire)", "1", 90],
+                    ["Légendaire", 0.1, "Idole cultiste", "1", 100],
+                    ["Légendaire", 0.1, "Flasque de vin mêlé de sang", "1", 100],
+                    ["Légendaire", 0.1, "Page du Liber Mortiferae Stillæ", "1", 100]
+                    ["Légendaire", 0.1, "Page du Codex Umbrae Aeternae", "1", 100]
+                ]
+            },
+        },
+        "Garde": {
+            "Sbire": {
+                meridiens: {
+                    domination: [1, 2], savoir: [1, 1], communication: [1, 2],
+                    puissance: [2, 4], mouvement: [2, 4], resilience: [1, 4]
+                },
+                equipementEssentiel: {
+                    arme: [
+                        ["Épée courte (Qualité 0)", 7],
+                        ["Épée longue (Qualité 0)", 7],
+                        ["Cimeterre (Qualité 0)", 7],
+                        ["Lance (Qualité 0)", 7],
+                        ["Bâton (Qualité 0)", 7],
+                        ["Hallebarde (Qualité 0)", 7],
+                        
+                        ["Marteau (Qualité 0)", 4],
+                        ["Chaîne à deux kamas (Qualité 0)", 4],
+                        ["Double-lame (Qualité 0)", 4],
+                        ["Bardiche (Qualité 0)", 4],
+                        ["Épée bâtarde (Qualité 0)", 4],
+                        ["Fouet (Qualité 0)", 4],
+                        ["Rapière (Qualité 0)", 4],
+                        ["Sabre (Qualité 0)", 4],
+                        
+                        ["Épée large (Qualité 0)", 2],
+                        ["Chaîne cloutée (Qualité 0)", 2],
+                        ["Masse (Qualité 0)", 2],
+                        ["Tonfa (Qualité 0)", 2],
+                        ["Jitte (Qualité 0)", 2],
+                        ["Javeline (Qualité 0)", 2],
+                        ["Tomahawk (Qualité 0)", 2],
+                        ["Sansetsukon (Qualité 0)", 2],
+                        ["Marteau à long manche (Qualité 0)", 2],
+                        ["Morgenstern (Qualité 0)", 2],
+                        
+                        ["Épée à deux mains (à identifier - Qualité 1)", 1],
+                        ["Hallebarde rétractable (à identifier - Qualité 1)", 1],
+                        ["Épée longue (à identifier - Qualité 1)", 1],
+                        ["Nunchaku (à identifier - Qualité 1)", 1],
+                        ["Lance (à identifier - Qualité 1)", 1],
+                        ["Rapière (à identifier - Qualité 1)", 1]
+                    ],
+                    tenue: [
+                        ["Vêtements en lambeaux", 50],
+                        ["Vêtements sales", 30],
+                        ["Gambison usé", 10],
+                        ["Botte d'aventurier", 1],
+                        ["Masque du Souffle Ancien", 1],
+                        ["Torse sanglant du Souffle Ancien", 1],
+                        ["Tenue du Bois Fossile", 1],
+                        ["Veste de l'Escrimeur élégant", 0.5],
+                        ["Chapeau de l'Escrimeur élégant", 0.5],
+                        ["Protège-Bras de l'Escrimeur élégant", 0.5],
+                        ["Grèves de l'Escrimeur élégant", 0.5],
+                        ["Casque de la Sentinelle", 0.5],
+                        ["Plastron de la Sentinelle", 0.5],
+                        ["Garde-Bras de la Sentinelle", 0.5],
+                        ["Jambières de la Sentinelle", 0.5],
+                        ["Tenue du Bastion imprenable", 0.5],
+                        ["Tunique Cloutée", 0.5],-
+                        ["Pantalon renforcé", 0.2],
+                        ["Gantelet renforcé", 0.1],
+                        ["Torse du Puma des Cimes", 0.1],
+                        ["Gantelets de la Main Sépulcrale", 0.1],
+                        ["Pantalon de la Main Sépulcrale", 0.1],
+                        ["Masque du Puma des Cimes", 0.1],
+                        ["Jambières du Puma des Cimes", 0.1],
+                        ["Gantelets du Puma des Cimes", 0.1],
+                        ["Gambison (à identifier - Qualité 1)", 0.1]
+                    ]
+                },
+                butinSupplementaire: [
+                    ["Commun", 80, "Sol", "2d6", 100],
+                    ["Commun", 80, "Rations", "1", 10],
+                    ["Commun", 80, "Pierre à aiguiser", "1", 10],
+                    ["Commun", 80, "Laissez-passer", "1", 1],
+                    ["Commun", 80, "Jeu de carte", "1", 5],
+                    ["Commun", 80, "Jeu de base pukllay", "1", 5],
+
+                    ["Incommun", 15, "Sol", "3d10", 100],
+                    ["Incommun", 15, "Laissez-passer", "1", 1],
+                    ["Incommun", 15, "Lettre compromettante", "1", 1],
+                    ["Incommun", 15, "Rations", "1d4", 10],
+                    ["Incommun", 15, "Ordre scellé", "1", 1],
+
+                    ["Rare", 4, "Sol", "5d10", 100],
+                    ["Rare", 4, "Rations", "1d6", 20],
+                    ["Rare", 4, "Pierre à aiguiser", "1", 50],
+                    ["Rare", 4, "Torche", "1", 50],
+                    ["Rare", 4, "Lettre compromettante", "1", 2],
+                    ["Rare", 4, "Ordre scellé", "1", 2],
+                    ["Rare", 4, "Bouclier (à identifier - Qualité 1)", "1", 2],
+
+                    ["Très rare", 0.9, "Sol", "10d10", 100],
+                    ["Très rare", 0.9, "Lettre compromettante", "1", 5],
+                    ["Très rare", 0.9, "Torche", "1", 70],
+                    ["Très rare", 0.9, "Ordre scellé", "1", 5],
+                    ["Très rare", 0.9, "Laissez-passer", "1", 20],
+                    ["Très rare", 0.9, "Pierre à aiguiser", "1", 50],
+
+                    ["Légendaire", 0.1, "Sol", "15d10", 100],
+                    ["Légendaire", 0.1, "Laissez-passer", "1", 50],
+                    ["Légendaire", 0.1, "Torche", "1", 100],
+                    ["Légendaire", 0.1, "Ordre scellé", "1", 10],
+                    ["Légendaire", 0.1, "Lettre compromettante", "1", 10],
+                    ["Légendaire", 0.1, "Pierre de Vrill (à identifier - Qualité 1)", "1", 5]
+                ]
+            },
+            "Spécialiste": {
+                meridiens: {
+                    domination: [1, 2], savoir: [1, 1], communication: [1, 2],
+                    puissance: [3, 6], mouvement: [3, 6], resilience: [2, 6]
+                },
+                equipementEssentiel: {
+                    arme: [
+                        ["Épée courte (à identifier - Qualité 1)", 7],
+                        ["Épée longue (à identifier - Qualité 1)", 7],
+                        ["Cimeterre (à identifier - Qualité 1)", 7],
+                        ["Lance (à identifier - Qualité 1)", 7],
+                        ["Bâton (à identifier - Qualité 1)", 7],
+                        ["Hallebarde (à identifier - Qualité 1)", 7],
+                        
+                        ["Marteau (à identifier - Qualité 1)", 4],
+                        ["Chaîne à deux kamas (à identifier - Qualité 1)", 4],
+                        ["Double-lame (à identifier - Qualité 1)", 4],
+                        ["Bardiche (à identifier - Qualité 1)", 4],
+                        ["Épée bâtarde (à identifier - Qualité 1)", 4],
+                        ["Fouet (à identifier - Qualité 1)", 4],
+                        ["Rapière (à identifier - Qualité 1)", 4],
+                        ["Sabre (à identifier - Qualité 1)", 4],
+                        
+                        ["Épée large (à identifier - Qualité 1)", 2],
+                        ["Chaîne cloutée (à identifier - Qualité 1)", 2],
+                        ["Masse (à identifier - Qualité 1)", 2],
+                        ["Tonfa (à identifier - Qualité 1)", 2],
+                        ["Jitte (à identifier - Qualité 1)", 2],
+                        ["Javeline (à identifier - Qualité 1)", 2],
+                        ["Tomahawk (à identifier - Qualité 1)", 2],
+                        ["Sansetsukon (à identifier - Qualité 1)", 2],
+                        ["Marteau à long manche (à identifier - Qualité 1)", 2],
+                        ["Morgenstern (à identifier - Qualité 1)", 2],
+                        
+                        ["Épée à deux mains (à identifier - Qualité 2)", 1],
+                        ["Hallebarde rétractable (à identifier - Qualité 2)", 1],
+                        ["Épée longue (à identifier - Qualité 2)", 1],
+                        ["Nunchaku (à identifier - Qualité 2)", 1],
+                        ["Lance (à identifier - Qualité 2)", 1],
+                        ["Rapière (à identifier - Qualité 2)", 1]
+                    ],
+                    tenue: [
+                        ["Vêtements en lambeaux", 15],
+                        ["Vêtements sales", 30],
+                        ["Gambison usé", 15],
+                        ["Botte d'aventurier", 2],
+                        ["Masque du Souffle Ancien", 1],
+                        ["Torse sanglant du Souffle Ancien", 2],
+                        ["Tenue du Bois Fossile", 2],
+                        ["Veste de l'Escrimeur élégant", 2],
+                        ["Chapeau de l'Escrimeur élégant", 2],
+                        ["Protège-Bras de l'Escrimeur élégant", 2],
+                        ["Grèves de l'Escrimeur élégant", 2],
+                        ["Casque de la Sentinelle", 2],
+                        ["Plastron de la Sentinelle", 2],
+                        ["Garde-Bras de la Sentinelle", 2],
+                        ["Jambières de la Sentinelle", 2],
+                        ["Tenue du Bastion imprenable", 2],
+                        ["Tunique Cloutée", 2],
+                        ["Pantalon renforcé", 2],
+                        ["Gantelet renforcé", 2],
+                        ["Torse du Puma des Cimes", 2],
+                        ["Gantelets de la Main Sépulcrale", 1],
+                        ["Pantalon de la Main Sépulcrale", 1],
+                        ["Masque du Puma des Cimes", 1],
+                        ["Jambières du Puma des Cimes", 1],
+                        ["Gantelets du Puma des Cimes", 1],
+                        ["Gambison (à identifier - Qualité 1)", 2]
+                    ]
+                },
+                butinSupplementaire: [
+                    ["Commun", 80, "Sol", "3d10", 100],
+                    ["Commun", 80, "Rations", "1", 10],
+                    ["Commun", 80, "Pierre à aiguiser", "1", 10],
+                    ["Commun", 80, "Laissez-passer", "1", 1],
+                    ["Commun", 80, "Jeu de carte", "1", 5],
+                    ["Commun", 80, "Jeu de base pukllay", "1", 5],
+
+                    ["Incommun", 15, "Sol", "5d10", 100],
+                    ["Incommun", 15, "Laissez-passer", "1", 1],
+                    ["Incommun", 15, "Lettre compromettante", "1", 1],
+                    ["Incommun", 15, "Rations", "1d4", 10],
+                    ["Incommun", 15, "Ordre scellé", "1", 1],
+                    ["Incommun", 15, "Bouclier (à identifier - Qualité 2)", "1", 1],
+
+                    ["Rare", 4, "Sol", "10d10", 100],
+                    ["Rare", 4, "Rations", "1d6", 20],
+                    ["Rare", 4, "Pierre à aiguiser", "1", 50],
+                    ["Rare", 4, "Torche", "1", 50],
+                    ["Rare", 4, "Lettre compromettante", "1", 2],
+                    ["Rare", 4, "Ordre scellé", "1", 2],
+                    ["Rare", 4, "Bouclier (à identifier - Qualité 2)", "1", 2],
+
+                    ["Très rare", 0.9, "Sol", "15d10", 100],
+                    ["Très rare", 0.9, "Lettre compromettante", "1", 5],
+                    ["Très rare", 0.9, "Torche", "1", 70],
+                    ["Très rare", 0.9, "Ordre scellé", "1", 5],
+                    ["Très rare", 0.9, "Laissez-passer", "1", 20],
+                    ["Très rare", 0.9, "Pierre à aiguiser", "1", 50],
+
+                    ["Légendaire", 0.1, "Sol", "20d10", 100],
+                    ["Légendaire", 0.1, "Laissez-passer", "1", 50],
+                    ["Légendaire", 0.1, "Torche", "1", 100],
+                    ["Légendaire", 0.1, "Ordre scellé", "1", 10],
+                    ["Légendaire", 0.1, "Lettre compromettante", "1", 10],
+                    ["Légendaire", 0.1, "Bouclier (à identifier - Qualité 2)", "1", 10],
+                    ["Légendaire", 0.1, "Pierre de Vrill (à identifier - Qualité 1)", "1", 5]
+                ]
+            },
+            "Lieutenant": {
+                meridiens: {
+                    domination: [2, 4], savoir: [2, 4], communication: [2, 5],
+                    puissance: [5, 9], mouvement: [6, 9], resilience: [5, 9]
+                },
+                equipementEssentiel: {
+                    arme: [
+                        ["Épée courte (à identifier - Qualité 2)", 7],
+                        ["Épée longue (à identifier - Qualité 2)", 7],
+                        ["Cimeterre (à identifier - Qualité 2)", 7],
+                        ["Lance (à identifier - Qualité 2)", 7],
+                        ["Bâton (à identifier - Qualité 2)", 7],
+                        ["Hallebarde (à identifier - Qualité 2)", 7],
+                        
+                        ["Marteau (à identifier - Qualité 2)", 4],
+                        ["Chaîne à deux kamas (à identifier - Qualité 2)", 4],
+                        ["Double-lame (à identifier - Qualité 2)", 4],
+                        ["Bardiche (à identifier - Qualité 2)", 4],
+                        ["Épée bâtarde (à identifier - Qualité 2)", 4],
+                        ["Fouet (à identifier - Qualité 2)", 4],
+                        ["Rapière (à identifier - Qualité 2)", 4],
+                        ["Sabre (à identifier - Qualité 2)", 4],
+                        
+                        ["Épée large (à identifier - Qualité 2)", 2],
+                        ["Chaîne cloutée (à identifier - Qualité 2)", 2],
+                        ["Masse (à identifier - Qualité 2)", 2],
+                        ["Tonfa (à identifier - Qualité 2)", 2],
+                        ["Jitte (à identifier - Qualité 2)", 2],
+                        ["Javeline (à identifier - Qualité 2)", 2],
+                        ["Tomahawk (à identifier - Qualité 2)", 2],
+                        ["Sansetsukon (à identifier - Qualité 2)", 2],
+                        ["Marteau à long manche (à identifier - Qualité 2)", 2],
+                        ["Morgenstern (à identifier - Qualité 2)", 2],
+                        
+                        ["Épée à deux mains (à identifier - Qualité 3)", 1],
+                        ["Hallebarde rétractable (à identifier - Qualité 3)", 1],
+                        ["Épée longue (à identifier - Qualité 3)", 1],
+                        ["Nunchaku (à identifier - Qualité 3)", 1],
+                        ["Lance (à identifier - Qualité 3)", 1],
+                        ["Rapière (à identifier - Qualité 3)", 1]
+                    ],
+                    tenue: [
+                        ["Vêtements sales", 15],
+                        ["Gambison usé", 15],
+                        ["Botte d'aventurier", 3],
+                        ["Masque du Souffle Ancien", 3],
+                        ["Torse sanglant du Souffle Ancien", 3],
+                        ["Tenue du Bois Fossile", 3],
+                        ["Veste de l'Escrimeur élégant", 5],
+                        ["Chapeau de l'Escrimeur élégant", 3],
+                        ["Protège-Bras de l'Escrimeur élégant", 3],
+                        ["Grèves de l'Escrimeur élégant", 3],
+                        ["Casque de la Sentinelle", 3],
+                        ["Plastron de la Sentinelle", 5],
+                        ["Garde-Bras de la Sentinelle", 3],
+                        ["Jambières de la Sentinelle", 3],
+                        ["Tenue du Bastion imprenable", 5],
+                        ["Tunique Cloutée", 3],
+                        ["Pantalon renforcé", 3],
+                        ["Gantelet renforcé", 3],
+                        ["Torse du Puma des Cimes", 1],
+                        ["Gantelets de la Main Sépulcrale", 1],
+                        ["Pantalon de la Main Sépulcrale", 1],
+                        ["Masque du Puma des Cimes", 1],
+                        ["Jambières du Puma des Cimes", 1],
+                        ["Gantelets du Puma des Cimes", 1],
+                    ]
+                },
+                butinSupplementaire: [
+                    ["Commun", 80, "Sol", "5d10", 100],
+                    ["Commun", 80, "Rations", "1", 10],
+                    ["Commun", 80, "Pierre à aiguiser", "1", 10],
+                    ["Commun", 80, "Laissez-passer", "1", 1],
+                    ["Commun", 80, "Jeu de carte", "1", 5],
+                    ["Commun", 80, "Jeu de base pukllay", "1", 5],
+                    ["Commun", 80, "Bouclier (à identifier - Qualité 2)", "1", 2],
+
+                    ["Incommun", 15, "Sol", "10d10", 100],
+                    ["Incommun", 15, "Laissez-passer", "1", 1],
+                    ["Incommun", 15, "Lettre compromettante", "1", 1],
+                    ["Incommun", 15, "Rations", "1d4", 10],
+                    ["Incommun", 15, "Ordre scellé", "1", 1],
+                    ["Incommun", 15, "Bouclier (à identifier - Qualité 2)", "1", 5],
+
+                    ["Rare", 4, "Sol", "15d10", 100],
+                    ["Rare", 4, "Rations", "1d6", 20],
+                    ["Rare", 4, "Pierre à aiguiser", "1", 70],
+                    ["Rare", 4, "Torche", "1", 50],
+                    ["Rare", 4, "Lettre compromettante", "1", 2],
+                    ["Rare", 4, "Ordre scellé", "1", 2],
+                    ["Rare", 4, "Bouclier (à identifier - Qualité 2)", "1", 10],
+
+                    ["Très rare", 0.9, "Sol", "20d10", 100],
+                    ["Très rare", 0.9, "Lettre compromettante", "1", 5],
+                    ["Très rare", 0.9, "Torche", "1", 70],
+                    ["Très rare", 0.9, "Ordre scellé", "1", 5],
+                    ["Très rare", 0.9, "Laissez-passer", "1", 20],
+                    ["Très rare", 0.9, "Pierre à aiguiser", "1", 100],
+                    ["Très rare", 0.9, "Bouclier (à identifier - Qualité 3)", "1", 15],
+
+                    ["Légendaire", 0.1, "Sol", "5d100", 100],
+                    ["Légendaire", 0.1, "Laissez-passer", "1", 50],
+                    ["Légendaire", 0.1, "Torche", "1", 100],
+                    ["Légendaire", 0.1, "Ordre scellé", "1", 10],
+                    ["Légendaire", 0.1, "Lettre compromettante", "1", 10],
+                    ["Légendaire", 0.1, "Pierre de Vrill (à identifier - Qualité 1)", "1", 5]
+                ]
+            },
+            "Némésis": {
+                meridiens: {
+                    domination: [4, 8], savoir: [4, 8], communication: [4, 8],
+                    puissance: [8, 13], mouvement: [9, 13], resilience: [8, 13]
+                },
+                equipementEssentiel: {
+                    arme: [
+                        ["Épée courte (à identifier - Qualité 3)", 7],
+                        ["Épée longue (à identifier - Qualité 3)", 7],
+                        ["Cimeterre (à identifier - Qualité 3)", 7],
+                        ["Lance (à identifier - Qualité 3)", 7],
+                        ["Bâton (à identifier - Qualité 3)", 7],
+                        ["Hallebarde (à identifier - Qualité 4)", 7],
+                        
+                        ["Marteau (à identifier - Qualité 4)", 4],
+                        ["Chaîne à deux kamas (à identifier - Qualité 4)", 4],
+                        ["Double-lame (à identifier - Qualité 4)", 4],
+                        ["Bardiche (à identifier - Qualité 4)", 4],
+                        ["Épée bâtarde (à identifier - Qualité 4)", 4],
+                        ["Fouet (à identifier - Qualité 4)", 4],
+                        ["Rapière (à identifier - Qualité 3)", 4],
+                        ["Sabre (à identifier - Qualité 4)", 4],
+                        
+                        ["Épée large (à identifier - Qualité 4)", 2],
+                        ["Chaîne cloutée (à identifier - Qualité 4)", 2],
+                        ["Masse (à identifier - Qualité 4)", 2],
+                        ["Tonfa (à identifier - Qualité 4)", 2],
+                        ["Jitte (à identifier - Qualité 4)", 2],
+                        ["Javeline (à identifier - Qualité 4)", 2],
+                        ["Tomahawk (à identifier - Qualité 4)", 2],
+                        ["Sansetsukon (à identifier - Qualité 4)", 2],
+                        ["Marteau à long manche (à identifier - Qualité 4)", 2],
+                        ["Morgenstern (à identifier - Qualité 4)", 2],
+                        
+                        ["Épée à deux mains (à identifier - Qualité 4)", 1],
+                        ["Hallebarde rétractable (à identifier - Qualité 4)", 1],
+                        ["Épée longue (à identifier - Qualité 4)", 1],
+                        ["Nunchaku (à identifier - Qualité 4)", 1],
+                        ["Lance (à identifier - Qualité 4)", 1],
+                        ["Rapière (à identifier - Qualité 4)", 1]
+                    ],
+                    tenue: [
+                        ["Botte d'aventurier", 1],
+                        ["Masque du Souffle Ancien", 1],
+                        ["Torse sanglant du Souffle Ancien", 1],
+                        ["Tenue du Bois Fossile", 10],
+                        ["Veste de l'Escrimeur élégant", 10],
+                        ["Protège-Bras de l'Escrimeur élégant", 10],
+                        ["Grèves de l'Escrimeur élégant", 10],
+                        ["Plastron de la Sentinelle", 0.1],
+                        ["Garde-Bras de la Sentinelle", 0.1],
+                        ["Jambières de la Sentinelle", 0.1],
+                        ["Tenue du Bastion imprenable", 0.1],
+                        ["Tunique Cloutée", 0.1],
+                        ["Pantalon renforcé", 0.1],
+                        ["Gantelet renforcé", 0.1],
+                        ["Torse du Puma des Cimes", 0.1],
+                        ["Gantelets de la Main Sépulcrale", 0.1],
+                        ["Pantalon de la Main Sépulcrale", 0.1],
+                        ["Masque du Puma des Cimes", 0.1],
+                        ["Jambières du Puma des Cimes", 0.1],
+                        ["Gantelets du Puma des Cimes", 0.1],
+                        ["Gambison (à identifier - Qualité 1)", 0.1]
+                    ]
+                },
+                butinSupplementaire: [
+                    ["Commun", 80, "Sol", "5d100", 100],
+                    ["Commun", 80, "Rations", "1", 10],
+                    ["Commun", 80, "Pierre à aiguiser", "1", 10],
+                    ["Commun", 80, "Laissez-passer", "1", 1],
+                    ["Commun", 80, "Chapeau de l'Escrimeur élégant", "1", 50],
+                    ["Commun", 80, "Veste de l'Escrimeur élégant", "1", 50],
+                    ["Commun", 80, "Protège-Bras de l'Escrimeur élégant", "1", 50],
+                    ["Commun", 80, "Grèves de l'Escrimeur élégant", "1", 50],
+                    ["Commun", 80, "Casque de la Sentinelle", "1", 50],
+                    ["Commun", 80, "Jeu de base pukllay", "1", 100],
+
+                    ["Incommun", 15, "Sol", "10d100", 100],
+                    ["Incommun", 15, "Laissez-passer", "1", 100],
+                    ["Incommun", 15, "Lettre compromettante", "1", 70],
+                    ["Incommun", 15, "Rations", "1d4", 100],
+                    ["Incommun", 15, "Ordre scellé", "1", 100],
+                    ["Incommun", 15, "Chapeau de l'Escrimeur élégant", "1", 70],
+                    ["Incommun", 15, "Casque de la Sentinelle", "1", 50],
+                    ["Incommun", 15, "Garde-Bras de la Sentinelle", "1", 50],
+                    ["Incommun", 15, "Plastron de la Sentinelle", "1", 50],
+                    ["Incommun", 15, "Jambières de la Sentinelle", "1", 50],
+
+                    ["Rare", 4, "Sol", "15d100", 100],
+                    ["Rare", 4, "Rations", "1d6", 100],
+                    ["Rare", 4, "Pierre à aiguiser", "1", 100],
+                    ["Rare", 4, "Torche", "1", 100],
+                    ["Rare", 4, "Lettre compromettante", "1", 100],
+                    ["Rare", 4, "Ordre scellé", "1", 100],
+                    ["Rare", 4, "Chapeau de l'Escrimeur élégant", "1", 70],
+                    ["Rare", 4, "Veste de l'Escrimeur élégant", "1", 70],
+                    ["Rare", 4, "Protège-Bras de l'Escrimeur élégant", "1", 70],
+                    ["Rare", 4, "Grèves de l'Escrimeur élégant", "1", 70],
+                    ["Rare", 4, "Casque de la Sentinelle", "1", 70],
+                    ["Rare", 4, "Garde-Bras de la Sentinelle", "1", 70],
+                    ["Rare", 4, "Plastron de la Sentinelle", "1", 70],
+                    ["Rare", 4, "Jambières de la Sentinelle", "1", 70],
+
+                    ["Très rare", 0.9, "Sol", "20d100", 100],
+                    ["Très rare", 0.9, "Lettre compromettante", "1", 100],
+                    ["Très rare", 0.9, "Torche", "1", 100],
+                    ["Très rare", 0.9, "Ordre scellé", "1", 100],
+                    ["Très rare", 0.9, "Laissez-passer", "1", 100],
+                    ["Très rare", 0.9, "Pierre à aiguiser", "1", 100],
+                    ["Très rare", 0.9, "Chapeau de l'Escrimeur élégant", "1", 80],
+                    ["Très rare", 0.9, "Veste de l'Escrimeur élégant", "1", 80],
+                    ["Très rare", 0.9, "Protège-Bras de l'Escrimeur élégant", "1", 80],
+                    ["Très rare", 0.9, "Grèves de l'Escrimeur élégant", "1", 80],
+                    ["Très rare", 0.9, "Casque de la Sentinelle", "1", 80],
+                    ["Très rare", 0.9, "Garde-Bras de la Sentinelle", "1", 80],
+                    ["Très rare", 0.9, "Plastron de la Sentinelle", "1", 80],
+                    ["Très rare", 0.9, "Jambières de la Sentinelle", "1", 80],
+
+                    ["Légendaire", 0.1, "Sol", "30d100", 100],
+                    ["Légendaire", 0.1, "Laissez-passer", "1", 100],
+                    ["Légendaire", 0.1, "Torche", "1", 100],
+                    ["Légendaire", 0.1, "Ordre scellé", "1", 100],
+                    ["Légendaire", 0.1, "Lettre compromettante", "1", 100],
+                    ["Légendaire", 0.1, "Chapeau de l'Escrimeur élégant", "1", 90],
+                    ["Légendaire", 0.1, "Veste de l'Escrimeur élégant", "1", 90]
+                    ["Légendaire", 0.1, "Protège-Bras de l'Escrimeur élégant", "1", 90]
+                    ["Légendaire", 0.1, "Grèves de l'Escrimeur élégant", "1", 90]
+                    ["Légendaire", 0.1, "Casque de la Sentinelle", "1", 90],
+                    ["Légendaire", 0.1, "Garde-Bras de la Sentinelle", "1", 90],
+                    ["Légendaire", 0.1, "Plastron de la Sentinelle", "1", 90],
+                    ["Légendaire", 0.1, "Jambières de la Sentinelle", "1", 90],
+                    ["Légendaire", 0.1, "Pierre de Vrill (à identifier - Qualité 3)", "1", 90]
+                ]
+            },
+        },
+        "Chasseur": {
+            "Sbire": {
+                meridiens: {
+                    domination: [1, 1], savoir: [1, 2], communication: [1, 3],
+                    puissance: [1, 4], mouvement: [2, 6], resilience: [1, 3]
+                },
+                equipementEssentiel: {
+                    arme: [
+                        ["Arbalète (Qualité 0)", 16],
+                        ["Arc court (Qualité 0)", 20],
+                        ["Arc long (Qualité 0)", 15],
+                        ["Lance (Qualité 0)", 15],
+                        ["Atlatl (Qualité 0)", 10],
+                        ["Boomerang (Qualité 0)", 10],
+                        ["Fronde (Qualité 0)", 10],
+                        ["Cracheur des Anciens (Qualité 0)", 1],
+                        ["Arc court (à identifier - Qualité 1)", 1],
+                        ["Arbalète (à identifier - Qualité 1)", 1],
+                        ["Arc long (à identifier - Qualité 1)", 0.8],
+                        ["Grand cracheur (à identifier - Qualité 1)", 0.2]
+                    ],
+                    tenue: [
+                        ["Vêtements en lambeaux", 50],
+                        ["Vêtements sales", 30],
+                        ["Gambison usé", 10],
+                        ["Tunique des Rivières Tressées", 1],
+                        ["Botte d'aventurier", 1],
+                        ["Bottes du Serpent de Cuivre", 1],
+                        ["Manteau du Maître Corbeau Gris", 1],
+                        ["Capuche du Maître Corbeau Gris", 1],
+                        ["Casque de l’Aigle de Nuit", 1],
+                        ["Gantelets de l’Aigle de Nuit", 1],
+                        ["Jambières de l’Aigle de Nuit", 1],
+                        ["Protège-épaules de l’Aigle de Nuit", 0.5],
+                        ["Protège-Bras de l'Escrimeur élégant", 0.5],
+                        ["Tenue de brigand", 0.5],
+                        ["Veste de l'Escrimeur élégant", 0.5]
+                    ]
+                },
+                butinSupplementaire: [
+                    ["Commun", 80, "Sol", "2d6", 100],
+                    ["Commun", 80, "Rations", "1", 10],
+                    ["Commun", 80, "Fourrure épaisse", "1", 10],
+                    ["Commun", 80, "Outre vide", "1", 5],
+                    ["Commun", 80, "Paillasse", "1", 5],
+                    ["Commun", 80, "Piège à collet", "1", 5],
+                    ["Commun", 80, "Piège à mâchoires", "1", 5],
+                    ["Commun", 80, "Silex et amorce", "1", 5],
+                    ["Commun", 80, "Sifflet silencieux", "1", 5],
+
+                    ["Incommun", 15, "Sol", "3d10", 100],
+                    ["Incommun", 15, "Outre d'alcool fort", "1", 20],
+                    ["Incommun", 15, "Rations", "1d4", 10],
+                    ["Incommun", 15, "Paillasse", "1", 5],
+                    ["Incommun", 15, "Piège à collet", "1", 5],
+                    ["Incommun", 15, "Piège à mâchoires", "1", 5],
+                    ["Incommun", 15, "Silex et amorce", "1", 5],
+                    ["Incommun", 15, "Sifflet silencieux", "1", 5],
+
+                    ["Rare", 4, "Sol", "5d10", 100],
+                    ["Rare", 4, "Rations", "1d6", 20],
+                    ["Rare", 4, "Paillasse", "1", 10],
+                    ["Rare", 4, "Piège à collet", "1", 10],
+                    ["Rare", 4, "Piège à mâchoires", "1", 10],
+                    ["Rare", 4, "Silex et amorce", "1", 10],
+                    ["Rare", 4, "Sifflet silencieux", "1", 10],
+
+                    ["Très rare", 0.9, "Sol", "10d10", 100],
+                    ["Très rare", 0.9, "Paillasse", "1", 2],
+                    ["Très rare", 0.9, "Piège à collet", "1", 2],
+                    ["Très rare", 0.9, "Piège à mâchoires", "1", 2],
+                    ["Très rare", 0.9, "Silex et amorce", "1", 2],
+                    ["Très rare", 0.9, "Sifflet silencieux", "1", 2],
+
+                    ["Légendaire", 0.1, "Sol", "15d10", 100],
+                    ["Légendaire", 0.1, "Paillasse", "1", 5],
+                    ["Légendaire", 0.1, "Piège à collet", "1", 5],
+                    ["Légendaire", 0.1, "Piège à mâchoires", "1", 5],
+                    ["Légendaire", 0.1, "Silex et amorce", "1", 5],
+                    ["Légendaire", 0.1, "Sifflet silencieux", "1", 5]
+                ]
+            },
+            "Spécialiste": {
+                meridiens: {
+                    domination: [1, 2], savoir: [2, 3], communication: [1, 2],
+                    puissance: [2, 4], mouvement: [3, 7], resilience: [3, 4]
+                },
+                equipementEssentiel: {
+                    arme: [
+                        ["Arbalète (à identifier - Qualité 1)", 16],
+                        ["Arc court (à identifier - Qualité 1)", 20],
+                        ["Arc long (à identifier - Qualité 1)", 15],
+                        ["Lance (à identifier - Qualité 1)", 15],
+                        ["Atlatl (à identifier - Qualité 1)", 10],
+                        ["Boomerang (à identifier - Qualité 1)", 10],
+                        ["Fronde (à identifier - Qualité 1)", 10],
+                        ["Cracheur des Anciens (à identifier - Qualité 1)", 1],
+                        ["Arc court (à identifier - Qualité 2)", 1],
+                        ["Arbalète (à identifier - Qualité 2)", 1],
+                        ["Arc long (à identifier - Qualité 2)", 0.8],
+                        ["Grand cracheur (à identifier - Qualité 2)", 0.2]
+                    ],
+                    tenue: [
+                        ["Vêtements en lambeaux", 20],
+                        ["Vêtements sales", 30],
+                        ["Gambison usé", 10],
+                        ["Tunique des Rivières Tressées", 4],
+                        ["Botte d'aventurier", 4],
+                        ["Bottes du Serpent de Cuivre", 4],
+                        ["Manteau du Maître Corbeau Gris", 4],
+                        ["Capuche du Maître Corbeau Gris", 3],
+                        ["Casque de l’Aigle de Nuit", 3],
+                        ["Gantelets de l’Aigle de Nuit", 3],
+                        ["Jambières de l’Aigle de Nuit", 3],
+                        ["Protège-épaules de l’Aigle de Nuit", 3],
+                        ["Protège-Bras de l'Escrimeur élégant", 3],
+                        ["Tenue de brigand", 3],
+                        ["Veste de l'Escrimeur élégant", 3]
+                    ]
+                },
+                butinSupplementaire: [
+                    ["Commun", 80, "Sol", "3d10", 100],
+                    ["Commun", 80, "Rations", "1", 10],
+                    ["Commun", 80, "Fourrure épaisse", "1", 10],
+                    ["Commun", 80, "Outre vide", "1", 5],
+                    ["Commun", 80, "Paillasse", "1", 5],
+                    ["Commun", 80, "Piège à collet", "1", 10],
+                    ["Commun", 80, "Piège à mâchoires", "1", 105],
+                    ["Commun", 80, "Silex et amorce", "1", 10],
+                    ["Commun", 80, "Sifflet silencieux", "1", 10],
+
+                    ["Incommun", 15, "Sol", "5d10", 100],
+                    ["Incommun", 15, "Outre d'alcool fort", "1", 20],
+                    ["Incommun", 15, "Rations", "1d4", 10],
+                    ["Incommun", 15, "Paillasse", "1", 10],
+                    ["Incommun", 15, "Piège à collet", "1", 10],
+                    ["Incommun", 15, "Piège à mâchoires", "1", 10],
+                    ["Incommun", 15, "Silex et amorce", "1", 10],
+                    ["Incommun", 15, "Sifflet silencieux", "1", 10],
+
+                    ["Rare", 4, "Sol", "10d10", 100],
+                    ["Rare", 4, "Rations", "1d6", 20],
+                    ["Rare", 4, "Paillasse", "1", 10],
+                    ["Rare", 4, "Piège à collet", "1", 10],
+                    ["Rare", 4, "Piège à mâchoires", "1", 10],
+                    ["Rare", 4, "Silex et amorce", "1", 10],
+                    ["Rare", 4, "Sifflet silencieux", "1", 10],
+
+                    ["Très rare", 0.9, "Sol", "15d10", 100],
+                    ["Très rare", 0.9, "Paillasse", "1", 20],
+                    ["Très rare", 0.9, "Piège à collet", "1", 20],
+                    ["Très rare", 0.9, "Piège à mâchoires", "1", 20],
+                    ["Très rare", 0.9, "Silex et amorce", "1", 20],
+                    ["Très rare", 0.9, "Sifflet silencieux", "1", 20],
+
+                    ["Légendaire", 0.1, "Sol", "20d10", 100],
+                    ["Légendaire", 0.1, "Paillasse", "1", 5],
+                    ["Légendaire", 0.1, "Piège à collet", "1", 50],
+                    ["Légendaire", 0.1, "Piège à mâchoires", "1", 50],
+                    ["Légendaire", 0.1, "Silex et amorce", "1", 50],
+                    ["Légendaire", 0.1, "Grand cracheur (à identifier - Qualité 3)", "1", 10],
+                    ["Légendaire", 0.1, "Sifflet silencieux", "1", 50]
+                ]
+            },
+            "Lieutenant": {
+                meridiens: {
+                    domination: [1, 3], savoir: [3, 5], communication: [2, 4],
+                    puissance: [3, 8], mouvement: [7, 9], resilience: [3, 8]
+                },
+                equipementEssentiel: {
+                    arme: [
+                        ["Arbalète (à identifier - Qualité 2)", 16],
+                        ["Arc court (à identifier - Qualité 2)", 20],
+                        ["Arc long (à identifier - Qualité 2)", 15],
+                        ["Lance (à identifier - Qualité 2)", 15],
+                        ["Atlatl (à identifier - Qualité 2)", 10],
+                        ["Boomerang (à identifier - Qualité 2)", 10],
+                        ["Fronde (à identifier - Qualité 2)", 10],
+                        ["Cracheur des Anciens (à identifier - Qualité 2)", 1],
+                        ["Arc court (à identifier - Qualité 3)", 1],
+                        ["Arbalète (à identifier - Qualité 3)", 1],
+                        ["Arc long (à identifier - Qualité 3)", 0.8],
+                        ["Grand cracheur (à identifier - Qualité 3)", 0.2]
+                    ],
+                    tenue: [
+                        ["Vêtements en lambeaux", 10],
+                        ["Vêtements sales", 10],
+                        ["Gambison usé", 10],
+                        ["Tunique des Rivières Tressées", 6],
+                        ["Botte d'aventurier", 6],
+                        ["Bottes du Serpent de Cuivre", 6],
+                        ["Manteau du Maître Corbeau Gris", 10],
+                        ["Capuche du Maître Corbeau Gris", 10],
+                        ["Casque de l’Aigle de Nuit", 7],
+                        ["Gantelets de l’Aigle de Nuit", 7],
+                        ["Jambières de l’Aigle de Nuit", 7],
+                        ["Protège-épaules de l’Aigle de Nuit", 7],
+                        ["Protège-Bras de l'Escrimeur élégant", 2],
+                        ["Veste de l'Escrimeur élégant", 2]
+                    ]
+                },
+                butinSupplementaire: [
+                    ["Commun", 80, "Sol", "5d10", 100],
+                    ["Commun", 80, "Rations", "1", 10],
+                    ["Commun", 80, "Fourrure épaisse", "1", 30],
+                    ["Commun", 80, "Outre vide", "1", 30],
+                    ["Commun", 80, "Paillasse", "1", 30],
+                    ["Commun", 80, "Piège à collet", "1", 30],
+                    ["Commun", 80, "Piège à mâchoires", "1", 30],
+                    ["Commun", 80, "Silex et amorce", "1", 30],
+                    ["Commun", 80, "Sifflet silencieux", "1", 30],
+
+                    ["Incommun", 15, "Sol", "10d10", 100],
+                    ["Incommun", 15, "Outre d'alcool fort", "1", 50],
+                    ["Incommun", 15, "Rations", "1d4", 50],
+                    ["Incommun", 15, "Paillasse", "1", 50],
+                    ["Incommun", 15, "Piège à collet", "1", 50],
+                    ["Incommun", 15, "Piège à mâchoires", "1", 50],
+                    ["Incommun", 15, "Silex et amorce", "1", 50],
+                    ["Incommun", 15, "Sifflet silencieux", "1", 50],
+
+                    ["Rare", 4, "Sol", "15d10", 100],
+                    ["Rare", 4, "Rations", "1d6", 50],
+                    ["Rare", 4, "Paillasse", "1", 50],
+                    ["Rare", 4, "Piège à collet", "1", 50],
+                    ["Rare", 4, "Piège à mâchoires", "1", 50],
+                    ["Rare", 4, "Silex et amorce", "1", 50],
+                    ["Rare", 4, "Sifflet silencieux", "1", 50],
+                    ["Rare", 4, "Épée bâtarde (à identifier - Qualité 3)", "1", 10],
+
+                    ["Très rare", 0.9, "Sol", "20d10", 100],
+                    ["Très rare", 0.9, "Paillasse", "1", 70],
+                    ["Très rare", 0.9, "Piège à collet", "1", 70],
+                    ["Très rare", 0.9, "Piège à mâchoires", "1", 70],
+                    ["Très rare", 0.9, "Silex et amorce", "1", 70],
+                    ["Très rare", 0.9, "Sifflet silencieux", "1", 70],
+                    ["Très rare", 0.9, "Arbalète (à identifier - Qualité 3)", "1", 15],
+                    ["Très rare", 0.9, "Épée bâtarde (à identifier - Qualité 3)", "1", 15],
+
+                    ["Légendaire", 0.1, "Sol", "5d100", 100],
+                    ["Légendaire", 0.1, "Paillasse", "1", 70],
+                    ["Légendaire", 0.1, "Piège à collet", "1", 70],
+                    ["Légendaire", 0.1, "Piège à mâchoires", "1", 70],
+                    ["Légendaire", 0.1, "Silex et amorce", "1", 70],
+                    ["Légendaire", 0.1, "Grand cracheur (à identifier - Qualité 3)", "1", 10],
+                    ["Légendaire", 0.1, "Protège-épaules de l’Aigle de Nuit", "1", 70],
+                    ["Légendaire", 0.1, "Arc-Luth", "1", 10],
+                    ["Légendaire", 0.1, "Sifflet silencieux", "1", 70]
+                ]
+            },
+            "Némésis": {
+                meridiens: {
+                    domination: [4, 7], savoir: [5, 9], communication: [4, 6],
+                    puissance: [6, 8], mouvement: [9, 18], resilience: [7, 10]
+                },
+                equipementEssentiel: {
+                    arme: [
+                        ["Arbalète (à identifier - Qualité 3)", 16],
+                        ["Arc court (à identifier - Qualité 3)", 20],
+                        ["Arc long (à identifier - Qualité 3)", 15],
+                        ["Lance (à identifier - Qualité 3)", 15],
+                        ["Atlatl (à identifier - Qualité 3)", 10],
+                        ["Boomerang (à identifier - Qualité 3)", 10],
+                        ["Fronde (à identifier - Qualité 3)", 10],
+                        ["Cracheur des Anciens (à identifier - Qualité 3)", 1],
+                        ["Arc court (à identifier - Qualité 4)", 1],
+                        ["Arbalète (à identifier - Qualité 4)", 1],
+                        ["Arc long (à identifier - Qualité 4)", 0.8],
+                        ["Grand cracheur (à identifier - Qualité 4)", 0.2]
+                    ],
+                    tenue: [
+                        ["Tunique des Rivières Tressées", 10],
+                        ["Bottes du Serpent de Cuivre", 10],
+                        ["Manteau du Maître Corbeau Gris", 10],
+                        ["Capuche du Maître Corbeau Gris", 10],
+                        ["Casque de l’Aigle de Nuit", 15],
+                        ["Gantelets de l’Aigle de Nuit", 15],
+                        ["Jambières de l’Aigle de Nuit", 15],
+                        ["Protège-épaules de l’Aigle de Nuit", 15],
+                    ]
+                },
+                butinSupplementaire: [
+                    ["Commun", 80, "Sol", "5d100", 100],
+                    ["Commun", 80, "Fourrure épaisse", "1", 100],
+                    ["Commun", 80, "Outre d'alcool fort", "1", 100],
+                    ["Commun", 80, "Piège à collet", "1", 100],
+                    ["Commun", 80, "Piège à mâchoires", "1", 100],
+                    ["Commun", 80, "Casque de l’Aigle de Nuit", "1", 50],
+                    ["Commun", 80, "Gantelets de l’Aigle de Nuit", "1", 50],
+                    ["Commun", 80, "Jambières de l’Aigle de Nuit", "1", 50],
+                    ["Commun", 80, "Protège-épaules de l’Aigle de Nuit", "1", 50],
+                    ["Commun", 80, "Sifflet silencieux", "1", 100],
+                    ["Commun", 80, "Arbalète (à identifier - Qualité 3)", "1", 50],
+                    ["Commun", 80, "Épée bâtarde (à identifier - Qualité 3)", "1", 50],
+
+                    ["Incommun", 15, "Sol", "10d100", 100],
+                    ["Incommun", 15, "Outre d'alcool fort", "1", 100],
+                    ["Incommun", 15, "Piège à collet", "1", 100],
+                    ["Incommun", 15, "Piège à mâchoires", "1", 100],
+                    ["Incommun", 15, "Sifflet silencieux", "1", 100],
+                    ["Incommun", 15, "Casque de l’Aigle de Nuit", "1", 70],
+                    ["Incommun", 15, "Gantelets de l’Aigle de Nuit", "1", 70],
+                    ["Incommun", 15, "Jambières de l’Aigle de Nuit", "1", 70],
+                    ["Incommun", 15, "Protège-épaules de l’Aigle de Nuit", "1", 70],
+                    ["Incommun", 15, "Arbalète (à identifier - Qualité 4)", "1", 50],
+                    ["Incommun", 15, "Épée bâtarde (à identifier - Qualité 4)", "1", 50],
+
+                    ["Rare", 4, "Sol", "15d100", 100],
+                    ["Rare", 4, "Piège à collet", "1", 100],
+                    ["Rare", 4, "Piège à mâchoires", "1", 100],
+                    ["Rare", 4, "Silex et amorce", "1", 100],
+                    ["Rare", 4, "Sifflet silencieux", "1", 100],
+                    ["Rare", 4, "Casque de l’Aigle de Nuit", "1", 90],
+                    ["Rare", 4, "Gantelets de l’Aigle de Nuit", "1", 90],
+                    ["Rare", 4, "Jambières de l’Aigle de Nuit", "1", 90],
+                    ["Rare", 4, "Protège-épaules de l’Aigle de Nuit", "1", 90],
+                    ["Rare", 4, "Arc-Luth", "1", 70],
+                    ["Rare", 4, "Épée bâtarde (à identifier - Qualité 4)", "1", 70],
+                    ["Rare", 4, "Bolts-de-Verre", "1", 10],
+
+                    ["Très rare", 0.9, "Sol", "20d100", 100],
+                    ["Très rare", 0.9, "Paillasse", "1", 70],
+                    ["Très rare", 0.9, "Piège à collet", "1", 70],
+                    ["Très rare", 0.9, "Piège à mâchoires", "1", 70],
+                    ["Très rare", 0.9, "Silex et amorce", "1", 70],
+                    ["Très rare", 0.9, "Sifflet silencieux", "1", 70],
+                    ["Très rare", 0.9, "Casque de l’Aigle de Nuit", "1", 90],
+                    ["Très rare", 0.9, "Gantelets de l’Aigle de Nuit", "1", 90],
+                    ["Très rare", 0.9, "Jambières de l’Aigle de Nuit", "1", 90],
+                    ["Très rare", 0.9, "Protège-épaules de l’Aigle de Nuit", "1", 90],
+                    ["Très rare", 0.9, "Arc-Luth", "1", 80],
+                    ["Très rare", 0.9, "Épée bâtarde (à identifier - Qualité 4)", "1", 80],
+                    ["Très rare", 0.9, "Bolts-de-Verre", "1", 50],
+
+                    ["Légendaire", 0.1, "Sol", "30d100", 100],
+                    ["Légendaire", 0.1, "Piège à collet", "1", 100],
+                    ["Légendaire", 0.1, "Piège à mâchoires", "1", 100],
+                    ["Légendaire", 0.1, "Silex et amorce", "1", 100],
+                    ["Légendaire", 0.1, "Grand cracheur (à identifier - Qualité 4)", "1", 90],
+                    ["Légendaire", 0.1, "Protège-épaules de l’Aigle de Nuit", "1", 90],
+                    ["Légendaire", 0.1, "Casque de l’Aigle de Nuit", "1", 90],
+                    ["Légendaire", 0.1, "Gantelets de l’Aigle de Nuit", "1", 90],
+                    ["Légendaire", 0.1, "Jambières de l’Aigle de Nuit", "1", 90],
+                    ["Légendaire", 0.1, "Arc-Luth", "1", 90],
+                    ["Légendaire", 0.1, "Bolts-de-Verre", "1", 90],
+                    ["Légendaire", 0.1, "Épée bâtarde (à identifier - Qualité 4)", "1", 90],
+                    ["Légendaire", 0.1, "Sifflet silencieux", "1", 70]
+                ]
+            },
+        },
+        "Voleur": {
+            "Sbire": { /* ... */ },
+            "Spécialiste": { /* ... */ },
+            "Lieutenant": { /* ... */ },
+            "Némésis": { /* ... */ }
+        },
+        "Chasseur de prime": {
+            "Sbire": { /* ... */ },
+            "Spécialiste": { /* ... */ },
+            "Lieutenant": { /* ... */ },
+            "Némésis": { /* ... */ }
+        }
+    },
+
+    "Neutre": {
+        "Habitant de village/tribu": {
+            meridiens: {
+                domination: [0, 0], savoir: [0, 0], communication: [0, 0],
+                puissance: [0, 0], mouvement: [0, 0], resilience: [0, 0]
+            },
+            equipementEssentiel: {
+                arme: [
+                    ["(Aucune)", 100]
+                ],
+                tenue: [
+                    ["(Aucune)", 100]
+                ]
+            },
+            butinSupplementaire: [
+                ["Commun", 80, "Sol", "2d6", 100],
+                ["Incommun", 80, "Sol", "2d6", 100],
+                ["Rare", 80, "Sol", "2d6", 100],
+                ["Très rare", 80, "Sol", "2d6", 100],
+            ]
+        },
+        "Habitant de cité": {
+            meridiens: { domination: [0, 0], savoir: [0, 0], communication: [0, 0], puissance: [0, 0], mouvement: [0, 0], resilience: [0, 0] },
+            equipementEssentiel: { arme: [["(Aucune)", 100]], tenue: [["(Aucune)", 100]] },
+            butinSupplementaire: []
+        },
+        "Aventurier": {
+            meridiens: { domination: [0, 0], savoir: [0, 0], communication: [0, 0], puissance: [0, 0], mouvement: [0, 0], resilience: [0, 0] },
+            equipementEssentiel: { arme: [["(Aucune)", 100]], tenue: [["(Aucune)", 100]] },
+            butinSupplementaire: []
+        },
+        "Artiste/Saltimbanque": {
+            meridiens: { domination: [0, 0], savoir: [0, 0], communication: [0, 0], puissance: [0, 0], mouvement: [0, 0], resilience: [0, 0] },
+            equipementEssentiel: { arme: [["(Aucune)", 100]], tenue: [["(Aucune)", 100]] },
+            butinSupplementaire: []
+        },
+        "Noble/Notable": {
+            meridiens: { domination: [0, 0], savoir: [0, 0], communication: [0, 0], puissance: [0, 0], mouvement: [0, 0], resilience: [0, 0] },
+            equipementEssentiel: { arme: [["(Aucune)", 100]], tenue: [["(Aucune)", 100]] },
+            butinSupplementaire: []
+        },
+        "Érudit/Präst": {
+            meridiens: { domination: [0, 0], savoir: [0, 0], communication: [0, 0], puissance: [0, 0], mouvement: [0, 0], resilience: [0, 0] },
+            equipementEssentiel: { arme: [["(Aucune)", 100]], tenue: [["(Aucune)", 100]] },
+            butinSupplementaire: []
+        },
+        "Herboriste/Apothicaire": {
+            meridiens: { domination: [0, 0], savoir: [0, 0], communication: [0, 0], puissance: [0, 0], mouvement: [0, 0], resilience: [0, 0] },
+            equipementEssentiel: { arme: [["(Aucune)", 100]], tenue: [["(Aucune)", 100]] },
+            butinSupplementaire: []
+        },
+        "Marchand/Caravanier": {
+            meridiens: { domination: [0, 0], savoir: [0, 0], communication: [0, 0], puissance: [0, 0], mouvement: [0, 0], resilience: [0, 0] },
+            equipementEssentiel: { arme: [["(Aucune)", 100]], tenue: [["(Aucune)", 100]] },
+            butinSupplementaire: []
+        }
+    }
+};
